@@ -1,0 +1,20 @@
+{{ define "main" }}
+  {{- $plural := .Data.Plural -}}
+  {{- if eq $plural "categories" -}}
+    {{ partial "taxonomy/categories.html" . }}
+  {{- else if eq $plural "tags" -}}
+    {{ partial "taxonomy/tags.html" . }}
+  {{- else -}}
+    <h1 class="dynamic-title">{{ .Title }}</h1>
+    <div id="tags" class="d-flex flex-wrap mx-xl-2">
+      {{- range $name, $term := index site.Taxonomies $plural }}
+        <div>
+          <a class="tag" href="{{ $term.Page.RelPermalink }}">
+            {{ $term.Page.LinkTitle }}
+            <span class="text-muted">{{ $term.Count }}</span>
+          </a>
+        </div>
+      {{- end }}
+    </div>
+  {{- end -}}
+{{ end }}

@@ -1,0 +1,97 @@
+  {{- $data := newScratch -}}
+  {{- $data.Set "counts" dict -}}
+  {{- $data.Set "subs" dict -}}
+
+  {{- range where site.RegularPages "Section" "posts" -}}
+    {{- $cats := .Params.categories -}}
+    {{- if $cats -}}
+      {{- $top := index $cats 0 -}}
+      {{- $counts := $data.Get "counts" -}}
+      {{- $data.Set "counts" (merge $counts (dict $top (add (index $counts $top | default 0) 1))) -}}
+      {{- if gt (len $cats) 1 -}}
+        {{- $sub := index $cats 1 -}}
+        {{- $subs := $data.Get "subs" -}}
+        {{- $topSubs := index $subs $top | default dict -}}
+        {{- $topSubs = merge $topSubs (dict $sub (add (index $topSubs $sub | default 0) 1)) -}}
+        {{- $data.Set "subs" (merge $subs (dict $top $topSubs)) -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+
+  {{- $counts := $data.Get "counts" -}}
+  {{- $subs := $data.Get "subs" -}}
+
+  <h1 class="dynamic-title">{{ .Title }}</h1>
+
+  <div id="categories">
+    {{- $tops := slice -}}
+    {{- range $k, $v := $counts }}{{ $tops = $tops | append $k }}{{ end -}}
+    {{- $tops = sort $tops -}}
+    {{- range $i, $top := $tops -}}
+      {{- $topSubs := index $subs $top | default dict -}}
+      {{- $subNames := slice -}}
+      {{- range $k, $v := $topSubs }}{{ $subNames = $subNames | append $k }}{{ end -}}
+      {{- $subNames = sort $subNames -}}
+      {{- $subCount := len $subNames -}}
+      {{- $postCount := index $counts $top -}}
+      <div class="card categories">
+        <!-- top-category -->
+        <div id="h_{{ $i }}" class="card-header d-flex justify-content-between hide-border-bottom">
+          <span class="ms-2">
+            <i class="far fa-folder{{ if gt $subCount 0 }}-open{{ end }} fa-fw"></i>
+
+            <a href="{{ printf "categories/%s/" (urlize $top) | relLangURL }}" class="mx-2">{{ $top }}</a>
+
+            <!-- content count -->
+            <span class="text-muted small font-weight-light">
+              {{ if gt $subCount 0 }}{{ $subCount }}
+                {{ if gt $subCount 1 }}{{ i18n "category_plural" }}{{ else }}{{ i18n "category_singular" }}{{ end }},
+              {{ end }}
+              {{ $postCount }}
+              {{ if gt $postCount 1 }}{{ i18n "post_plural" }}{{ else }}{{ i18n "post_singular" }}{{ end }}
+            </span>
+          </span>
+
+          <!-- arrow -->
+          {{- if gt $subCount 0 }}
+            <a
+              href="#l_{{ $i }}"
+              data-bs-toggle="collapse"
+              aria-expanded="true"
+              aria-label="h_{{ $i }}-trigger"
+              class="category-trigger hide-border-bottom"
+            >
+              <i class="fas fa-fw fa-angle-down"></i>
+            </a>
+          {{- else }}
+            <span data-bs-toggle="collapse" class="category-trigger hide-border-bottom disabled">
+              <i class="fas fa-fw fa-angle-right"></i>
+            </span>
+          {{- end }}
+        </div>
+        <!-- .card-header -->
+
+        <!-- Sub-categories -->
+        {{- if gt $subCount 0 }}
+          <div id="l_{{ $i }}" class="collapse show" aria-expanded="true">
+            <ul class="list-group">
+              {{- range $subNames }}
+                {{- $n := index $topSubs . }}
+                <li class="list-group-item">
+                  <i class="far fa-folder fa-fw"></i>
+
+                  <a href="{{ printf "categories/%s/" (urlize .) | relLangURL }}" class="mx-2">{{ . }}</a>
+
+                  <span class="text-muted small font-weight-light">
+                    {{ $n }}
+                    {{ if gt $n 1 }}{{ i18n "post_plural" }}{{ else }}{{ i18n "post_singular" }}{{ end }}
+                  </span>
+                </li>
+              {{- end }}
+            </ul>
+          </div>
+        {{- end }}
+      </div>
+      <!-- .card -->
+    {{- end }}
+  </div>

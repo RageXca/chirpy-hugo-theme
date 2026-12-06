@@ -1,0 +1,153 @@
+# UI strings — ported from upstream `_data/locales/en.yml`
+
+[layout_post]
+other = "Post"
+
+[layout_category]
+other = "Category"
+
+[layout_tag]
+other = "Tag"
+
+[home]
+other = "Home"
+
+[categories]
+other = "Categories"
+
+[tags]
+other = "Tags"
+
+[archives]
+other = "Archives"
+
+[about]
+other = "About"
+
+[search_hint]
+other = "Search"
+
+[cancel]
+other = "Cancel"
+
+[no_results]
+other = "Oops! No results found."
+
+[lastmod]
+other = "Recently Updated"
+
+[trending_tags]
+other = "Trending Tags"
+
+[toc]
+other = "Contents"
+
+[license_template]
+other = "This post is licensed under {{ .license }} by the author."
+
+[license_name]
+other = "CC BY 4.0"
+
+[license_link]
+other = "https://creativecommons.org/licenses/by/4.0/"
+
+[copyright_brief]
+other = "Some rights reserved."
+
+[copyright_verbose]
+other = "Except where otherwise noted, the blog posts on this site are licensed under the Creative Commons Attribution 4.0 International (CC BY 4.0) License by the author."
+
+[meta_template]
+other = "Using the {{ .theme }} theme for {{ .platform }}."
+
+[not_found_statement]
+other = "Sorry, we've misplaced that URL or it's pointing to something that doesn't exist."
+
+[update_found]
+other = "New content available"
+
+[update]
+other = "Update"
+
+[theme_light]
+other = "Light"
+
+[theme_dark]
+other = "Dark"
+
+[theme_system]
+other = "System"
+
+[written_by]
+other = "By"
+
+[pinned]
+other = "Pinned"
+
+[posted]
+other = "Posted"
+
+[updated]
+other = "Updated"
+
+[words]
+other = "words"
+
+[pageview_measure]
+other = "views"
+
+[read_time_unit]
+other = "min"
+
+[read_time_prompt]
+other = "read"
+
+[edit_post]
+other = "Edit this post"
+
+[further_reading]
+other = "Further Reading"
+
+[share]
+other = "Share"
+
+[newer]
+other = "Newer"
+
+[older]
+other = "Older"
+
+[copied]
+other = "Copied!"
+
+[share_link_title]
+other = "Copy link"
+
+[share_link_succeed]
+other = "Link copied successfully!"
+
+[category_singular]
+other = "category"
+
+[category_plural]
+other = "categories"
+
+[post_singular]
+other = "post"
+
+[post_plural]
+other = "posts"
+
+# Date formats (Go reference time layout, replaces strftime/dayjs pairs)
+[date_format]
+other = "Jan 2, 2006"
+
+[date_format_archives]
+other = "Jan"
+
+# Go template layout handed to dayjs (`data-df`)
+[date_format_dayjs]
+other = "ll"
+
+[date_format_dayjs_archives]
+other = "MMM"

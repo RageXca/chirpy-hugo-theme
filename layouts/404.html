@@ -1,0 +1,11 @@
+{{ define "main" }}
+  <div class="row flex-grow-1">
+    <div class="col-12 text-center mt-5">
+      <h1 class="display-1">404</h1>
+      <p class="lead">{{ i18n "not_found_statement" }}</p>
+      <p class="mt-4">
+        <a href="{{ "/" | relLangURL }}" class="btn btn-outline-primary">{{ i18n "home" }}</a>
+      </p>
+    </div>
+  </div>
+{{ end }}

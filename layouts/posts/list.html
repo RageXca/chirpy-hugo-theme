@@ -1,0 +1,19 @@
+{{ define "main" }}
+  {{- $posts := where site.RegularPages "Section" "posts" -}}
+  {{- $visible := where $posts "Params.pin" "!=" true -}}
+  {{- $pinned := where $posts "Params.pin" true -}}
+  {{- $all := slice -}}
+  {{- range $pinned }}{{ $all = $all | append . }}{{ end -}}
+  {{- range $visible }}{{ $all = $all | append . }}{{ end -}}
+  {{- $paginator := .Paginate $all -}}
+
+  <h1 class="dynamic-title">{{ .Title }}</h1>
+  <div id="post-list" class="flex-grow-1 px-xl-1">
+    {{- range $paginator.Pages }}
+      {{ partial "post-card.html" (dict "page" .) }}
+    {{- end }}
+  </div>
+  {{- if gt $paginator.TotalPages 1 }}
+    {{ partial "post-paginator.html" . }}
+  {{- end }}
+{{ end }}

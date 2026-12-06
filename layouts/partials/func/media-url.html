@@ -1,0 +1,23 @@
+{{- /*
+  Build a media resource URL, honouring `params.cdn` and `params.media_subpath`.
+  Ported from `_includes/media-url.html`.
+
+  Params: src (required), ctx (page, optional), subpath (optional), absolute (bool)
+  Returns: string
+*/ -}}
+{{- $src := .src | default "" -}}
+{{- $url := $src -}}
+{{- if and $url (not (strings.Contains $url ":")) -}}
+  {{- $subpath := .subpath | default "" -}}
+  {{- if $subpath }}{{ $url = printf "%s/%s" (strings.TrimSuffix "/" $subpath) $url }}{{ end -}}
+  {{- $url = replaceRE `/{2,}` "/" (printf "/%s" (strings.TrimPrefix "/" $url)) -}}
+  {{- with site.Params.cdn -}}
+    {{- $url = printf "%s%s" (strings.TrimSuffix "/" .) $url -}}
+  {{- end -}}
+{{- end -}}
+{{- if and $url .absolute (not (strings.Contains $url ":")) -}}
+  {{- $url = $url | absURL -}}
+{{- else if and $url (not (strings.Contains $url ":")) -}}
+  {{- $url = $url | relURL -}}
+{{- end -}}
+{{- return $url -}}

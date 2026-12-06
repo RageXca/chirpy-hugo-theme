@@ -1,0 +1,6 @@
+{{- /* Prompt block — replaces kramdown `{: .prompt-tip }` blockquote attributes.
+       Usage: {{< prompt tip >}}Markdown goes here{{< /prompt >}} (tip|info|warning|danger) */ -}}
+{{- $type := .Get 0 | default "info" -}}
+<blockquote class="prompt-{{ $type }}">
+{{ .Inner | markdownify }}
+</blockquote>

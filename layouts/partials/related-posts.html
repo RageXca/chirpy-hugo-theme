@@ -1,0 +1,56 @@
+{{- $ctx := . -}}
+{{- $tags := $ctx.Params.tags | default slice -}}
+{{- $cats := $ctx.Params.categories | default slice -}}
+{{- $scores := dict -}}
+
+{{- range $tags -}}
+  {{- $term := index site.Taxonomies.tags (lower .) -}}
+  {{- with $term -}}
+    {{- range .Pages -}}
+      {{- $scores = merge $scores (dict .RelPermalink (add (index $scores .RelPermalink | default 0) 2)) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- range $cats -}}
+  {{- $term := index site.Taxonomies.categories (lower .) -}}
+  {{- with $term -}}
+    {{- range .Pages -}}
+      {{- $scores = merge $scores (dict .RelPermalink (add (index $scores .RelPermalink | default 0) 1)) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $list := slice -}}
+{{- range $link, $score := $scores -}}
+  {{- if ne (strings.TrimSuffix "/" $link) (strings.TrimSuffix "/" $ctx.RelPermalink) -}}
+    {{- with site.GetPage $link -}}
+      {{- $list = $list | append (dict "score" $score "page" .) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $list = sort $list "score" "desc" -}}
+{{- $rel := first 3 $list -}}
+
+{{- if $rel }}
+  <aside id="related-posts" aria-labelledby="related-label">
+    <h3 class="mb-4" id="related-label">{{- i18n "further_reading" -}}</h3>
+    <nav class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4 mb-4">
+      {{- range $rel }}
+        {{- $post := .page }}
+        <article class="col">
+          <a href="{{ $post.RelPermalink }}" class="post-preview card h-100">
+            <div class="card-body">
+              {{ partial "datetime.html" (dict "date" $post.Date) }}
+              <h4 class="pt-0 my-2">{{ $post.Title }}</h4>
+              <div class="text-muted">
+                <p>{{ partial "func/summary.html" (dict "ctx" $post) }}</p>
+              </div>
+            </div>
+          </a>
+        </article>
+      {{- end }}
+    </nav>
+  </aside>
+  <!-- #related-posts -->
+{{- end }}

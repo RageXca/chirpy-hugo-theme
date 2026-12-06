@@ -1,0 +1,11 @@
+{{- $ctx := . -}}
+{{- $comments := site.Params.comments -}}
+{{- $provider := "" -}}
+{{- with $comments }}{{ $provider = .provider | default "" }}{{ end -}}
+{{- if and $provider (ne $ctx.Params.comments false) -}}
+  {{- $conf := index $comments $provider -}}
+  {{- if eq $provider "giscus" }}{{ partial "comments/giscus.html" (dict "ctx" $ctx "conf" $conf) }}
+  {{- else if eq $provider "utterances" }}{{ partial "comments/utterances.html" (dict "ctx" $ctx "conf" $conf) }}
+  {{- else if eq $provider "disqus" }}{{ partial "comments/disqus.html" (dict "ctx" $ctx "conf" $conf) }}
+  {{- end -}}
+{{- end -}}

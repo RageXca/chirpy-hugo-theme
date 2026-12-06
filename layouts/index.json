@@ -1,0 +1,16 @@
+{{- $posts := where site.RegularPages "Section" "posts" -}}
+[
+{{- range $i, $p := $posts -}}
+  {{- $cats := $p.Params.categories | default slice -}}
+  {{- $tags := $p.Params.tags | default slice -}}
+  {{- if $i }},{{ end }}
+  {
+    "title": {{ $p.Title | jsonify }},
+    "url": {{ $p.RelPermalink | jsonify }},
+    "categories": {{ delimit $cats ", " | jsonify }},
+    "tags": {{ delimit $tags ", " | jsonify }},
+    "date": {{ $p.Date.Format "2006-01-02 15:04:05 -0700" | jsonify }},
+    "content": {{ $p.Plain | truncate 4000 "" | jsonify }}
+  }
+{{- end -}}
+]

@@ -1,0 +1,63 @@
+{{- $home := i18n "home" }}
+<!-- The Top Bar -->
+
+<header id="topbar-wrapper" class="flex-shrink-0" aria-label="Top Bar">
+  <div id="topbar" class="d-flex align-items-center justify-content-between px-lg-3 h-100">
+    <nav id="breadcrumb" aria-label="Breadcrumb">
+      {{- if .IsHome }}
+        <span>{{ $home }}</span>
+      {{- else if eq .Kind "term" }}
+        {{- $label := .Title }}
+        {{- with .Parent }}{{ $label = i18n .Title | default .Title }}{{ end }}
+        <span><a href="{{ "/" | relLangURL }}">{{ $home }}</a></span>
+        <span><a href="{{ .Parent.RelPermalink }}">{{ $label | humanize | title }}</a></span>
+        <span>{{ .Title }}</span>
+      {{- else }}
+        <span><a href="{{ "/" | relLangURL }}">{{ $home }}</a></span>
+        {{- if .IsPage }}
+          <span>{{ .Title }}</span>
+        {{- else }}
+          <span>{{ .Title }}</span>
+        {{- end }}
+      {{- end }}
+    </nav>
+    <!-- endof #breadcrumb -->
+
+    <button type="button" id="sidebar-trigger" class="btn btn-link" aria-label="Sidebar">
+      <i class="fas fa-bars fa-fw"></i>
+    </button>
+
+    <div id="topbar-title">
+      {{- if .IsHome }}
+        {{ site.Title }}
+      {{- else if or (eq .Kind "section") (eq .Kind "taxonomy") }}
+        {{ .Title }}
+      {{- else if eq .Kind "term" }}
+        {{ .Title }}
+      {{- else if eq .Kind "page" }}
+        {{ .Title }}
+      {{- else }}
+        {{ .Title }}
+      {{- end }}
+    </div>
+
+    <button type="button" id="search-trigger" class="btn btn-link" aria-label="Search">
+      <i class="fas fa-search fa-fw"></i>
+    </button>
+
+    <search id="search" class="align-items-center ms-3 ms-lg-0">
+      <i class="fas fa-search fa-fw"></i>
+      <input
+        class="form-control"
+        id="search-input"
+        type="search"
+        aria-label="search"
+        autocomplete="off"
+        placeholder="{{ i18n "search_hint" }}..."
+      >
+    </search>
+    <button type="button" class="btn btn-link text-decoration-none" id="search-cancel">
+      {{- i18n "cancel" }}
+    </button>
+  </div>
+</header>

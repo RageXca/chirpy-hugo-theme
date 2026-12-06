@@ -1,0 +1,8 @@
+  {{- $fav := "img/favicons" }}
+  <link rel="icon" type="image/png" href="{{ printf "%s/favicon-96x96.png" $fav | relURL }}" sizes="96x96">
+  <link rel="icon" type="image/svg+xml" href="{{ printf "%s/favicon.svg" $fav | relURL }}">
+  <link rel="shortcut icon" href="{{ printf "%s/favicon.ico" $fav | relURL }}">
+  <link rel="apple-touch-icon" sizes="180x180" href="{{ printf "%s/apple-touch-icon.png" $fav | relURL }}">
+  {{- with site.Params.pwa }}{{ if .enabled }}
+  <link rel="manifest" href="{{ printf "%s/site.webmanifest" $fav | relURL }}">
+  {{- end }}{{ end }}

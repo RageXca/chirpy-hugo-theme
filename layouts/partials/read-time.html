@@ -1,0 +1,15 @@
+{{- /* Reading time + word count tooltip. Params: ctx, prompt (bool) */ -}}
+{{- $ctx := .ctx -}}
+{{- $words := $ctx.WordCount -}}
+{{- $wpm := 180 -}}
+{{- $minutes := div $words $wpm -}}
+{{- if lt $minutes 1 }}{{ $minutes = 1 }}{{ end -}}
+<span
+  class="readtime"
+  data-bs-toggle="tooltip"
+  data-bs-placement="bottom"
+  title="{{ $words }} {{ i18n "words" }}"
+>
+  <em>{{ $minutes }} {{ i18n "read_time_unit" }}</em>
+  {{- if .prompt }} {{ i18n "read_time_prompt" }}{{ end }}
+</span>

@@ -1,0 +1,85 @@
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f7f7f7">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1b1b1e">
+  <meta
+    name="viewport"
+    content="width=device-width, user-scalable=no, initial-scale=1, shrink-to-fit=no, viewport-fit=cover"
+  >
+
+  {{ partial "seo.html" . }}
+
+  {{ with site.Params.social.fediverse_handle }}
+    <!-- Fediverse handle/creator -->
+    <meta name="fediverse:creator" content="{{ . }}">
+  {{ end }}
+
+  <title>
+    {{- if not .IsHome -}}
+      {{- if and (eq .Kind "page") (eq .Section "posts") }}{{ .Title }} | {{ site.Title
+      }}{{ else }}{{ with .Title }}{{ . }} | {{ end }}{{ site.Title }}{{ end -}}
+    {{- else -}}
+      {{- site.Title -}}
+    {{- end -}}
+  </title>
+
+  {{ partial "favicons.html" . }}
+
+  <!-- Resource Hints -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="dns-prefetch" href="https://fonts.gstatic.com">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
+
+  <!-- Bootstrap -->
+  {{- $bs := resources.Get "css/bootstrap.css" }}
+  {{- if $bs }}
+    {{- $bs = $bs | minify | fingerprint }}
+    <link rel="stylesheet" href="{{ $bs.RelPermalink }}" integrity="{{ $bs.Data.Integrity }}" crossorigin="anonymous">
+  {{- else }}
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5/dist/css/bootstrap.min.css">
+  {{- end }}
+
+  <!-- Theme style -->
+  {{- $theme := resources.Get "css/chirpy.css" | minify | fingerprint }}
+  <link rel="stylesheet" href="{{ $theme.RelPermalink }}" integrity="{{ $theme.Data.Integrity }}" crossorigin="anonymous">
+
+  <!-- Web Font -->
+  {{- $webfonts := site.Params.webfonts | default "https://fonts.googleapis.com/css2?family=Lato:wght@300;400&family=Source+Sans+Pro:wght@400;600;700;900&display=swap" }}
+  <link rel="stylesheet" href="{{ $webfonts }}">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7/css/all.min.css">
+
+  <!-- 3rd-party Dependencies -->
+  {{- $tocEnabled := and site.Params.toc (or (not (isset .Params "toc")) .Params.toc) }}
+  {{- if and $tocEnabled (eq .Kind "page") }}
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tocbot@4/dist/tocbot.min.css">
+  {{- end }}
+
+  {{- if in (slice "home" "page" "term" "section" "taxonomy") .Kind }}
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/loading-attribute-polyfill@2/dist/loading-attribute-polyfill.min.css">
+  {{- end }}
+
+  {{- if or (eq .Kind "page") .IsHome }}
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox@3/dist/css/glightbox.min.css">
+  {{- end }}
+
+  <!-- Scripts -->
+  {{- $themeJs := resources.Get "js/dist/theme.min.js" }}
+  {{- if $themeJs }}
+    <script src="{{ ($themeJs | fingerprint).RelPermalink }}"></script>
+  {{- else }}
+    <script src="{{ "js/dist/theme.min.js" | relURL }}"></script>
+  {{- end }}
+
+  {{ partial "js-selector.html" . }}
+
+  {{- if hugo.IsProduction }}
+    {{ partial "analytics.html" . }}
+  {{- end }}
+
+  {{- with site.Params.custom_head }}
+    {{ . | safeHTML }}
+  {{- end }}

@@ -1,0 +1,29 @@
+{
+  "name": "chirpy-hugo",
+  "version": "1.0.0",
+  "description": "Hugo port of jekyll-theme-chirpy",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "npm run build:css && npm run build:js",
+    "build:css": "sass --no-source-map --style=compressed --load-path=assets/scss assets/scss/chirpy.scss assets/css/chirpy.css && cp node_modules/bootstrap/dist/css/bootstrap.min.css assets/css/bootstrap.css",
+    "build:css:purge": "node scripts/purgecss.mjs",
+    "build:js": "rollup -c scripts/rollup.config.mjs",
+    "watch:js": "rollup -c scripts/rollup.config.mjs -w",
+    "serve": "cd exampleSite && hugo server --themesDir ../.. --disableFastRender"
+  },
+  "dependencies": {
+    "@popperjs/core": "^2.11.8",
+    "bootstrap": "^5.3.8"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.29.7",
+    "@babel/preset-env": "^7.29.7",
+    "@rollup/plugin-babel": "^7.1.0",
+    "@rollup/plugin-node-resolve": "^16.0.3",
+    "@rollup/plugin-terser": "^1.0.0",
+    "purgecss": "^8.0.0",
+    "rollup": "^4.62.2",
+    "sass": "^1.94.0"
+  }
+}

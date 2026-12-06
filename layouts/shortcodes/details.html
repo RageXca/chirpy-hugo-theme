@@ -1,0 +1,7 @@
+{{- /* Collapsible block — drop-in replacement for the `details` shortcode
+       used by other Hugo themes.
+       Usage: {{< details summary="Title" >}}body{{< /details >}} */ -}}
+<details>
+  <summary>{{ .Get "summary" | default "Details" | safeHTML }}</summary>
+  <div class="details-body">{{ .Inner | markdownify }}</div>
+</details>

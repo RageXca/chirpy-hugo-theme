@@ -1,0 +1,56 @@
+// Chirpy Hugo theme entry point.
+// The upstream Jekyll Sass sources (abstracts, base, components, layout, pages,
+// themes) are compiled unchanged; only this shim and the Bootstrap include differ.
+
+@use 'abstracts/variables';
+@use 'main';
+
+// --- Hugo / Chroma shims -------------------------------------------------
+// The upstream build gets its code-block gutter from Rouge's table markup.
+// The Hugo render hook emits the same table; the rules below cover the few
+// differences left by Chroma.
+
+.highlight .rouge-table {
+  margin-bottom: 0;
+  border: 0;
+}
+
+.highlight .rouge-table .rouge-gutter pre,
+.highlight .rouge-table .rouge-code pre {
+  background: transparent;
+  border: 0;
+}
+
+.highlight .rouge-code pre {
+  padding: 0;
+}
+
+.highlight code {
+  background: transparent;
+}
+
+// Chroma escapes the trailing newline of a block into an empty last line.
+.highlight .rouge-code pre:empty {
+  display: none;
+}
+
+// Task lists: Goldmark renders real <input> elements. The theme's CSS hides
+// them in favour of Font Awesome icons, so style the native fallback.
+.content ul.task-list {
+  li > input[type='checkbox'] {
+    margin-right: 0.35rem;
+    vertical-align: middle;
+    accent-color: var(--checkbox-checked-color);
+  }
+}
+
+// Chroma line highlighting (`hl_lines`) uses .hl on the wrapped line.
+.highlight .hl {
+  display: block;
+  background-color: rgb(255 255 0 / 10%);
+}
+
+// Footnote block.
+.content .footnotes {
+  font-size: 0.875rem;
+}

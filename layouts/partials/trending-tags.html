@@ -1,0 +1,11 @@
+{{- $tags := site.Taxonomies.tags -}}
+{{- if $tags }}
+  <section>
+    <h2 class="panel-heading">{{- i18n "trending_tags" -}}</h2>
+    <div class="d-flex flex-wrap mt-3 mb-1 me-3">
+      {{- range first 10 $tags.ByCount }}
+        <a class="post-tag btn btn-outline-primary" href="{{ .Page.RelPermalink }}">{{ .Page.LinkTitle }}</a>
+      {{- end }}
+    </div>
+  </section>
+{{- end }}

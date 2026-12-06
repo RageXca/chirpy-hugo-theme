@@ -1,0 +1,67 @@
+<!-- JS selector for site. Ported from `_includes/js-selector.html`. -->
+
+{{- $urls := slice "https://cdn.jsdelivr.net/npm/simple-jekyll-search@1/dest/simple-jekyll-search.min.js" -}}
+{{- $isPost := eq .Kind "page" -}}
+{{- $isHome := .IsHome -}}
+
+{{- if or $isPost $isHome (eq .Kind "section") -}}
+  {{- $urls = $urls | append "https://cdn.jsdelivr.net/npm/loading-attribute-polyfill@2/dist/loading-attribute-polyfill.umd.min.js" -}}
+  {{- if not $isHome -}}
+    {{- $urls = $urls | append "https://cdn.jsdelivr.net/npm/glightbox@3/dist/js/glightbox.min.js" -}}
+    {{- $urls = $urls | append "https://cdn.jsdelivr.net/npm/clipboard@2/dist/clipboard.min.js" -}}
+  {{- end -}}
+{{- end -}}
+
+{{- if or $isHome $isPost (eq .Layout "archives") (eq .Kind "term") (eq .Kind "taxonomy") (eq .Kind "section") -}}
+  {{- $locale := substr site.Language.Lang 0 2 -}}
+  {{- $urls = $urls | append "https://cdn.jsdelivr.net/npm/dayjs@1/dayjs.min.js" -}}
+  {{- $urls = $urls | append (printf "https://cdn.jsdelivr.net/npm/dayjs@1/locale/%s.js" $locale) -}}
+  {{- $urls = $urls | append "https://cdn.jsdelivr.net/npm/dayjs@1/plugin/relativeTime.js" -}}
+  {{- $urls = $urls | append "https://cdn.jsdelivr.net/npm/dayjs@1/plugin/localizedFormat.js" -}}
+{{- end -}}
+
+{{- $pageToc := true -}}
+{{- if isset .Params "toc" }}{{ $pageToc = .Params.toc }}{{ end -}}
+{{- if and site.Params.toc $pageToc (eq .Kind "page") -}}
+  {{- $urls = $urls | append "https://cdn.jsdelivr.net/npm/tocbot@4/dist/tocbot.min.js" -}}
+{{- end -}}
+
+{{- if .Params.mermaid -}}
+  {{- $urls = $urls | append "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js" -}}
+{{- end -}}
+
+{{- $combined := slice -}}
+{{- range $urls -}}
+  {{- if hasPrefix . "https://cdn.jsdelivr.net/" -}}
+    {{- $combined = $combined | append (strings.TrimPrefix "https://cdn.jsdelivr.net/" .) -}}
+  {{- else -}}
+    <script defer src="{{ . }}"></script>
+  {{- end -}}
+{{- end -}}
+{{- with $combined }}
+<script defer src="https://cdn.jsdelivr.net/combine/{{ delimit . "," }}"></script>
+{{- end }}
+
+{{- $js := "commons" -}}
+{{- if $isHome }}{{ $js = "home" }}
+{{- else if $isPost }}{{ $js = "post" }}
+{{- else if eq .Layout "categories" }}{{ $js = "categories" }}
+{{- else if or (eq .Layout "archives") (eq .Kind "term") (eq .Kind "taxonomy") }}{{ $js = "misc" }}
+{{- else if eq .Kind "page" }}{{ $js = "page" }}
+{{- end }}
+{{- $bundle := resources.Get (printf "js/dist/%s.min.js" $js) }}
+<script defer src="{{ if $bundle }}{{ ($bundle | fingerprint).RelPermalink }}{{ else }}{{ printf "js/dist/%s.min.js" $js | relURL }}{{ end }}"></script>
+
+{{- if .Params.math }}
+  <!-- MathJax -->
+  <script>
+    MathJax = { tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] } };
+  </script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+{{- end }}
+
+{{- if $isPost }}
+  {{- if eq (site.Params.pageviews.provider | default "") "goatcounter" }}
+    {{- partial "pageviews/goatcounter.html" . }}
+  {{- end }}
+{{- end }}

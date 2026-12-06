@@ -1,0 +1,13 @@
+{{- /* Post summary: front matter description, else stripped content truncated.
+       Params: ctx, max (default 200), full (bool)  */ -}}
+{{- $ctx := .ctx -}}
+{{- $max := .max | default 200 -}}
+{{- $out := "" -}}
+{{- with $ctx.Description -}}
+  {{- $out = . -}}
+{{- else -}}
+  {{- $out = $ctx.Summary | plainify | htmlUnescape -}}
+  {{- $out = replaceRE `\s+` " " $out | strings.TrimSpace -}}
+  {{- if not .full }}{{ $out = $out | truncate $max }}{{ end -}}
+{{- end -}}
+{{- return $out -}}

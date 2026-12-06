@@ -1,0 +1,10 @@
+{{- /* Analytics loader — only rendered in production, like upstream. */ -}}
+{{- $a := site.Params.analytics -}}
+{{- with $a -}}
+  {{- with .google }}{{ with .id }}{{ partial "analytics/google.html" (dict "id" .) }}{{ end }}{{ end -}}
+  {{- with .goatcounter }}{{ with .id }}{{ partial "analytics/goatcounter.html" (dict "id" .) }}{{ end }}{{ end -}}
+  {{- with .umami }}{{ with .id }}{{ partial "analytics/umami.html" (dict "id" . "domain" $.Site.Params.analytics.umami.domain) }}{{ end }}{{ end -}}
+  {{- with .matomo }}{{ with .id }}{{ partial "analytics/matomo.html" (dict "id" . "domain" $.Site.Params.analytics.matomo.domain) }}{{ end }}{{ end -}}
+  {{- with .cloudflare }}{{ with .id }}{{ partial "analytics/cloudflare.html" (dict "id" .) }}{{ end }}{{ end -}}
+  {{- with .fathom }}{{ with .id }}{{ partial "analytics/fathom.html" (dict "id" .) }}{{ end }}{{ end -}}
+{{- end -}}

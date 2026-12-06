@@ -1,0 +1,15 @@
+{{- $posts := where site.RegularPages "Section" "posts" -}}
+{{- $recent := first 5 (sort $posts "Lastmod" "desc") -}}
+{{- if $recent }}
+  <section id="access-lastmod">
+    <h2 class="panel-heading">{{- i18n "lastmod" -}}</h2>
+    <ul class="content list-unstyled ps-0 pb-1 ms-1 mt-2">
+      {{- range $recent }}
+        <li class="text-truncate lh-lg">
+          <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+        </li>
+      {{- end }}
+    </ul>
+  </section>
+  <!-- #access-lastmod -->
+{{- end }}

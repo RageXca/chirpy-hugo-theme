@@ -1,0 +1,151 @@
+# Chaînes d'interface — traduction française
+
+[layout_post]
+other = "Article"
+
+[layout_category]
+other = "Catégorie"
+
+[layout_tag]
+other = "Tag"
+
+[home]
+other = "Accueil"
+
+[categories]
+other = "Catégories"
+
+[tags]
+other = "Tags"
+
+[archives]
+other = "Archives"
+
+[about]
+other = "À propos"
+
+[search_hint]
+other = "Rechercher"
+
+[cancel]
+other = "Annuler"
+
+[no_results]
+other = "Oups ! Aucun résultat."
+
+[lastmod]
+other = "Mis à jour récemment"
+
+[trending_tags]
+other = "Tags populaires"
+
+[toc]
+other = "Sommaire"
+
+[license_template]
+other = "Ce texte est publié sous licence {{ .license }} par son auteur."
+
+[license_name]
+other = "CC BY 4.0"
+
+[license_link]
+other = "https://creativecommons.org/licenses/by/4.0/"
+
+[copyright_brief]
+other = "Certains droits réservés."
+
+[copyright_verbose]
+other = "Sauf mention contraire, les articles de ce site sont publiés sous licence Creative Commons Attribution 4.0 International (CC BY 4.0) par leur auteur."
+
+[meta_template]
+other = "Propulsé par {{ .platform }}, thème {{ .theme }}."
+
+[not_found_statement]
+other = "Désolé, cette URL n'existe pas ou pointe vers une page disparue."
+
+[update_found]
+other = "Nouveau contenu disponible"
+
+[update]
+other = "Mettre à jour"
+
+[theme_light]
+other = "Clair"
+
+[theme_dark]
+other = "Sombre"
+
+[theme_system]
+other = "Système"
+
+[written_by]
+other = "Par"
+
+[posted]
+other = "Publié"
+
+[pinned]
+other = "Épinglé"
+
+[updated]
+other = "Modifié"
+
+[words]
+other = "mots"
+
+[pageview_measure]
+other = "vues"
+
+[read_time_unit]
+other = "min"
+
+[read_time_prompt]
+other = "de lecture"
+
+[edit_post]
+other = "Modifier cet article"
+
+[further_reading]
+other = "À lire aussi"
+
+[share]
+other = "Partager"
+
+[newer]
+other = "Plus récent"
+
+[older]
+other = "Plus ancien"
+
+[copied]
+other = "Copié !"
+
+[share_link_title]
+other = "Copier le lien"
+
+[share_link_succeed]
+other = "Lien copié !"
+
+[category_singular]
+other = "catégorie"
+
+[category_plural]
+other = "catégories"
+
+[post_singular]
+other = "article"
+
+[post_plural]
+other = "articles"
+
+[date_format]
+other = "2 Jan 2006"
+
+[date_format_archives]
+other = "Jan"
+
+[date_format_dayjs]
+other = "ll"
+
+[date_format_dayjs_archives]
+other = "MMM"

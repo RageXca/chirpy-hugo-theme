@@ -1,0 +1,10 @@
+{{- $avatar := site.Params.avatar | default "" -}}
+{{- $out := "" -}}
+{{- if $avatar -}}
+  {{- $out = partial "func/media-url.html" (dict "src" $avatar "absolute" false) -}}
+{{- else -}}
+  {{- with site.Params.github }}{{ with .username -}}
+    {{- $out = printf "https://github.com/%s.png" . -}}
+  {{- end }}{{ end -}}
+{{- end -}}
+{{- return $out -}}

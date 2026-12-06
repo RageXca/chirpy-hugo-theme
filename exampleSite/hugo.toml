@@ -1,0 +1,189 @@
+# Site configuration for the Hugo port of Chirpy.
+# Every key below mirrors a `_config.yml` key of the Jekyll theme — see PORTING.md.
+
+baseURL = "https://example.org/"
+title = "Chirpy"
+theme = "chirpy"
+
+defaultContentLanguage = "en"
+locale = "en"
+timeZone = "Asia/Shanghai"
+enableRobotsTXT = true
+hasCJKLanguage = false
+
+# `paginate: 10` in Jekyll → pagination.pagerSize in Hugo
+[pagination]
+  pagerSize = 10
+
+# jekyll-archives permalinks (`/tags/:name/`, `/categories/:name/`) are Hugo defaults
+[taxonomies]
+  tag = "tags"
+  category = "categories"
+
+# `permalink: /posts/:title/` from the Jekyll defaults scope
+[permalinks]
+  posts = "/posts/:slug/"
+
+# `assets/js/data/search.json` → a JSON output format on the home page
+[outputs]
+  home = ["HTML", "JSON"]
+  section = ["HTML"]
+
+[outputFormats.JSON]
+  mediaType = "application/json"
+  baseName = "index"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+    [markup.goldmark.parser]
+      autoHeadingID = true
+      autoHeadingIDType = "github"
+  [markup.highlight]
+    noClasses = false
+    lineNos = false
+    guessSyntax = false
+    tabWidth = 2
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 4
+
+[params]
+  description = "A minimal, responsive and feature-rich theme for technical writing — Hugo port of jekyll-theme-chirpy."
+  tagline = "A text-focused Hugo theme"
+
+  # Optional: pin the color scheme (light|dark). Empty = follow the system + toggle.
+  theme_mode = ""
+
+  # Prefix for local media resources, e.g. "https://cdn.example.com"
+  cdn = "https://chirpy-img.netlify.app"
+
+  avatar = "/commons/avatar.jpg"
+  social_preview_image = ""
+
+  # Global switch for the table of contents; posts can override with `toc: false`
+  toc = true
+
+  [params.social]
+    name = "your_full_name"
+    email = "example@domain.com"
+    fediverse_handle = ""
+    links = ["https://twitter.com/username", "https://github.com/username"]
+
+  [params.github]
+    username = "github_username"
+
+  [params.twitter]
+    username = "twitter_username"
+
+  # Sidebar icon row (`_data/contact.yml`)
+  [[params.contact]]
+    type = "github"
+    icon = "fab fa-github"
+  [[params.contact]]
+    type = "twitter"
+    icon = "fa-brands fa-x-twitter"
+  [[params.contact]]
+    type = "email"
+    icon = "fas fa-envelope"
+    noblank = true
+  [[params.contact]]
+    type = "rss"
+    icon = "fas fa-rss"
+    noblank = true
+
+  # Webmaster verification (`webmaster_verifications` in Jekyll)
+  [params.webmaster_verifications]
+    google = ""
+    bing = ""
+    yandex = ""
+    baidu = ""
+
+  # Analytics — only injected in production builds
+  [params.analytics]
+    [params.analytics.google]
+      id = ""
+    [params.analytics.goatcounter]
+      id = ""
+    [params.analytics.umami]
+      id = ""
+      domain = ""
+    [params.analytics.matomo]
+      id = ""
+      domain = ""
+    [params.analytics.cloudflare]
+      id = ""
+    [params.analytics.fathom]
+      id = ""
+
+  [params.pageviews]
+    provider = "" # goatcounter
+
+  [params.actions.edit_post]
+    enabled = true
+    url = "https://github.com/cotes2020/jekyll-theme-chirpy/edit/master"
+    static_url = false
+
+  [params.comments]
+    provider = "" # disqus | utterances | giscus
+    [params.comments.disqus]
+      shortname = ""
+    [params.comments.utterances]
+      repo = ""
+      issue_term = "pathname"
+    [params.comments.giscus]
+      repo = ""
+      repo_id = ""
+      category = ""
+      category_id = ""
+      mapping = "pathname"
+      strict = "0"
+      input_position = "bottom"
+      lang = ""
+      reactions_enabled = "1"
+
+  # Share buttons at the end of each post (`_data/share.yml`)
+  [[params.share.platforms]]
+    type = "Twitter"
+    icon = "fa-brands fa-square-x-twitter"
+    link = "https://twitter.com/intent/tweet?text=TITLE&url=URL"
+  [[params.share.platforms]]
+    type = "Facebook"
+    icon = "fab fa-facebook-square"
+    link = "https://www.facebook.com/sharer/sharer.php?title=TITLE&u=URL"
+  [[params.share.platforms]]
+    type = "Telegram"
+    icon = "fab fa-telegram"
+    link = "https://t.me/share/url?url=URL&text=TITLE"
+
+  [params.pwa]
+    enabled = false
+
+[[menus.main]]
+  name = "Categories"
+  pageRef = "/categories"
+  weight = 10
+  [menus.main.params]
+    icon = "fas fa-stream"
+
+[[menus.main]]
+  name = "Tags"
+  pageRef = "/tags"
+  weight = 20
+  [menus.main.params]
+    icon = "fas fa-tags"
+
+[[menus.main]]
+  name = "Archives"
+  pageRef = "/archives"
+  weight = 30
+  [menus.main.params]
+    icon = "fas fa-archive"
+
+[[menus.main]]
+  name = "About"
+  pageRef = "/about"
+  weight = 40
+  [menus.main.params]
+    icon = "fas fa-info-circle"

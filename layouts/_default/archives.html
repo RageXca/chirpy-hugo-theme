@@ -1,0 +1,18 @@
+{{ define "main" }}
+  {{- $posts := where site.RegularPages "Section" "posts" -}}
+  <h1 class="dynamic-title">{{ .Title }}</h1>
+  <div id="archives" class="pl-xl-3">
+    {{- range $posts.GroupByDate "2006" }}
+      <time class="year lead d-block">{{ .Key }}</time>
+      <ul class="list-unstyled">
+        {{- range .Pages }}
+          <li>
+            <span class="date day" data-ts="{{ .Date.Unix }}" data-df="DD">{{ .Date.Format "02" }}</span>
+            <span class="date month small text-muted ms-1" data-ts="{{ .Date.Unix }}" data-df="{{ i18n "date_format_dayjs_archives" }}">{{ .Date.Format (i18n "date_format_archives") }}</span>
+            <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+          </li>
+        {{- end }}
+      </ul>
+    {{- end }}
+  </div>
+{{ end }}

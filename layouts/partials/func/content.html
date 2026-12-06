@@ -1,0 +1,9 @@
+{{- /* Post-process rendered content, mirroring `_includes/refactor-content.html`.
+       Tables and images are handled by render hooks; task-list checkboxes are
+       rewritten here because Goldmark emits real <input> elements. */ -}}
+{{- $c := .Content -}}
+{{- $c = replaceRE `<input[^>]*checked[^>]*>` `<i class="fas fa-check-circle fa-fw checked"></i>` $c -}}
+{{- $c = replaceRE `<input[^>]*type="checkbox"[^>]*>` `<i class="far fa-circle fa-fw"></i>` $c -}}
+{{- /* Tag the lists that contain task items so the upstream `.task-list` CSS applies. */ -}}
+{{- $c = replaceRE `(?s)<ul>(\s*)<li><i class="(fa[rs] fa-(?:check-)?circle fa-fw(?: checked)?)"` `<ul class="task-list">${1}<li><i class="${2}"` $c -}}
+{{- return ($c | safeHTML) -}}

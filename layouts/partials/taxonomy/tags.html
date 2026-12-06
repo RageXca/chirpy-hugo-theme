@@ -1,0 +1,11 @@
+  <h1 class="dynamic-title">{{ .Title }}</h1>
+  <div id="tags" class="d-flex flex-wrap mx-xl-2">
+    {{- range $name, $term := site.Taxonomies.tags }}
+      <div>
+        <a class="tag" href="{{ $term.Page.RelPermalink }}">
+          {{ $term.Page.LinkTitle }}
+          <span class="text-muted">{{ $term.Count }}</span>
+        </a>
+      </div>
+    {{- end }}
+  </div>

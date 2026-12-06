@@ -1,0 +1,36 @@
+{{- $p := .Paginator -}}
+<!-- The paginator for post list on HomePage. -->
+
+<nav aria-label="Page Navigation">
+  <ul class="pagination align-items-center mt-4 mb-0">
+    <!-- left arrow -->
+    <li class="page-item {{ if not $p.HasPrev }}disabled{{ end }}">
+      <a class="page-link" href="{{ with $p.Prev }}{{ .URL }}{{ else }}#{{ end }}" aria-label="previous-page">
+        <i class="fas fa-angle-left"></i>
+      </a>
+    </li>
+
+    <!-- page numbers -->
+    {{- $prevShown := false -}}
+    {{- range $p.Pagers -}}
+      {{- $i := .PageNumber -}}
+      <li class="page-item {{ if eq $i $p.PageNumber }}active{{ end }}">
+        <a class="page-link" href="{{ .URL }}">{{ $i }}</a>
+      </li>
+    {{- end -}}
+
+    <!-- mobile pagination -->
+    <li class="page-index align-middle">
+      <span>{{ $p.PageNumber }}</span>
+      <span class="text-muted">/ {{ $p.TotalPages }}</span>
+    </li>
+
+    <!-- right arrow -->
+    <li class="page-item {{ if not $p.HasNext }}disabled{{ end }}">
+      <a class="page-link" href="{{ with $p.Next }}{{ .URL }}{{ else }}#{{ end }}" aria-label="next-page">
+        <i class="fas fa-angle-right"></i>
+      </a>
+    </li>
+  </ul>
+</nav>
+<!-- .pagination -->

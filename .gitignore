@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Hugo build output
+public/
+resources/_gen/
+.hugo_build.lock
+exampleSite/public/
+exampleSite/resources/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp

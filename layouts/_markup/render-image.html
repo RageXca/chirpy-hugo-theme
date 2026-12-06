@@ -1,0 +1,6 @@
+{{- $src := .Destination -}}
+{{- $alt := .Text | default "image" -}}
+{{- $title := .Title -}}
+<a href="{{ $src | safeURL }}" class="popup img-link shimmer">
+  <img src="{{ $src | safeURL }}" alt="{{ $alt }}" loading="lazy"{{ with $title }} title="{{ . }}"{{ end }}>
+</a>

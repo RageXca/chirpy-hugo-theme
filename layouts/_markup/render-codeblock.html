@@ -1,0 +1,36 @@
+{{- $lang := .Type | default "" -}}
+{{- $code := .Inner -}}
+{{- $attrs := .Attributes | default dict -}}
+{{- $label := "" -}}
+{{- $icon := "fas fa-code fa-fw small" -}}
+{{- with $attrs.file -}}
+  {{- $label = . -}}
+  {{- $icon = "far fa-file-code fa-fw" -}}
+{{- else -}}
+  {{- if $lang }}{{ $label = partial "func/lang-alias.html" $lang }}{{ end -}}
+{{- end -}}
+
+{{- $showLinenos := true -}}
+{{- if isset $attrs "linenos" }}{{ $showLinenos = ne (printf "%v" $attrs.linenos) "false" }}{{ end -}}
+
+{{- $hl := transform.HighlightCodeBlock . (dict "lineNos" false "noClasses" false) -}}
+{{- $inner := $hl.Inner -}}
+{{- $n := len (strings.Split (strings.TrimRight "\n" $code) "\n") -}}
+
+<div class="highlight">
+  <div class="code-header">
+    <span data-label-text="{{ $label }}"><i class="{{ $icon }}"></i></span>
+    <button aria-label="copy" data-title-succeed="{{ i18n "copied" }}"><i class="far fa-clipboard"></i></button>
+  </div>
+  <div class="highlight"><code>
+    {{- if $showLinenos -}}
+      <table class="rouge-table"><tbody><tr>
+        <td class="rouge-gutter gl"><pre class="lineno">{{ range $i := seq 1 $n }}{{ $i }}
+{{ end }}</pre></td>
+        <td class="rouge-code"><pre>{{ $inner }}</pre></td>
+      </tr></tbody></table>
+    {{- else -}}
+      <span class="rouge-code"><pre>{{ $inner }}</pre></span>
+    {{- end -}}
+  </code></div>
+</div>

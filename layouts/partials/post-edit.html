@@ -1,0 +1,12 @@
+{{- $ctx := . -}}
+{{- $edit := site.Params.actions.edit_post -}}
+{{- with $edit }}{{ if .enabled }}
+  {{- $url := .url }}
+  {{- if not .static_url }}{{ $url = printf "%s/%s" (strings.TrimSuffix "/" .url) (strings.TrimPrefix "/" $ctx.File.Path) }}{{ end }}
+  <div class="post-edit">
+    <a href="{{ $url }}" target="_blank" rel="noopener">
+      <i class="fa fa-pen fa-fw me-1"></i>
+      <span>{{ i18n "edit_post" }}</span>
+    </a>
+  </div>
+{{- end }}{{ end }}

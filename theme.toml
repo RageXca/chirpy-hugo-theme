@@ -1,0 +1,21 @@
+# theme.toml — Hugo theme metadata
+name = "Chirpy Hugo"
+license = "MIT"
+licenselink = "https://github.com/cotes2020/jekyll-theme-chirpy/blob/master/LICENSE"
+description = "A text-focused, sidebar-layout theme for technical writing — Hugo port of jekyll-theme-chirpy 7.6.0."
+homepage = "https://github.com/cotes2020/jekyll-theme-chirpy"
+demosite = ""
+tags = ["blog", "documentation", "sidebar", "dark mode", "search", "multilingual"]
+features = ["blog", "taxonomies", "search", "dark mode", "toc", "syntax highlighting", "comments", "analytics"]
+
+[author]
+  name = "Cotes Chung (original Jekyll theme)"
+  homepage = "https://github.com/cotes2020/"
+
+[original]
+  author = "Cotes Chung"
+  homepage = "https://github.com/cotes2020/jekyll-theme-chirpy"
+  repo = "https://github.com/cotes2020/jekyll-theme-chirpy"
+
+[min_version]
+  hugo = "0.158.0"

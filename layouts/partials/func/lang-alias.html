@@ -1,0 +1,41 @@
+{{- /* Ported from `_includes/language-alias.html`. Params: language code. Returns: label */ -}}
+{{- $lang := . | default "" -}}
+{{- $out := "" -}}
+{{- $map := dict
+  "actionscript" "ActionScript" "as" "ActionScript" "as3" "ActionScript"
+  "applescript" "AppleScript"
+  "brightscript" "BrightScript" "bs" "BrightScript" "brs" "BrightScript"
+  "cfscript" "CFScript" "cfc" "CFScript"
+  "coffeescript" "CoffeeScript" "coffee" "CoffeeScript" "coffee-script" "CoffeeScript"
+  "cs" "C#" "csharp" "C#"
+  "erl" "Erlang"
+  "graphql" "GraphQL"
+  "haskell" "Haskell" "hs" "Haskell"
+  "javascript" "JavaScript" "js" "JavaScript"
+  "make" "Makefile" "mf" "Makefile" "gnumake" "Makefile" "bsdmake" "Makefile"
+  "md" "Markdown" "mkd" "Markdown"
+  "m" "Matlab"
+  "objective_c" "Objective-C" "objc" "Objective-C" "obj-c" "Objective-C" "obj_c" "Objective-C" "objectivec" "Objective-C"
+  "perl" "Perl" "pl" "Perl"
+  "php" "PHP" "php3" "PHP" "php4" "PHP" "php5" "PHP"
+  "py" "Python"
+  "rb" "Ruby"
+  "rs" "Rust" "no_run" "Rust" "ignore" "Rust" "should_panic" "Rust"
+  "bash" "Shell" "zsh" "Shell" "ksh" "Shell" "sh" "Shell"
+  "st" "Smalltalk" "squeak" "Smalltalk"
+  "tex" "TeX"
+  "latex" "LaTeX"
+  "ts" "TypeScript" "typescript" "TypeScript"
+  "vb" "Visual Basic" "visualbasic" "Visual Basic"
+  "vue" "Vue.js" "vuejs" "Vue.js"
+  "yml" "YAML"
+-}}
+{{- $upper := slice "css" "html" "scss" "ssh" "toml" "xml" "yaml" "json" -}}
+{{- if isset $map $lang -}}
+  {{- $out = index $map $lang -}}
+{{- else if in $upper $lang -}}
+  {{- $out = $lang | upper -}}
+{{- else -}}
+  {{- $out = $lang | strings.FirstUpper -}}
+{{- end -}}
+{{- return $out -}}

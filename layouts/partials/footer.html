@@ -1,0 +1,34 @@
+{{- $platform := `<a href="https://gohugo.io" target="_blank" rel="noopener">Hugo</a>` }}
+{{- $theme := printf `<a data-bs-toggle="tooltip" data-bs-placement="top" title="v%s" href="https://github.com/cotes2020/jekyll-theme-chirpy" target="_blank" rel="noopener">Chirpy</a>` (site.Params.theme_version | default "7.6.0") }}
+<!-- The Footer -->
+
+<footer
+  aria-label="Site Info"
+  class="d-flex flex-column justify-content-center text-muted flex-lg-row justify-content-lg-between align-items-lg-center pb-lg-3"
+>
+  <p>
+    {{- "©" }}
+    <time>{{ now.Format "2006" }}</time>
+
+    {{- with site.Params.social }}
+      {{- $links := .links }}
+      {{- if $links }}
+        <a href="{{ index $links 0 }}">{{ .name }}</a>.
+      {{- else }}
+        <em class="fst-normal">{{ .name }}</em>.
+      {{- end }}
+    {{- end }}
+
+    <span
+      data-bs-toggle="tooltip"
+      data-bs-placement="top"
+      title="{{ i18n "copyright_verbose" }}"
+    >
+      {{- i18n "copyright_brief" -}}
+    </span>
+  </p>
+
+  <p>
+    {{ i18n "meta_template" (dict "PLATFORM" ($platform | safeHTML) "THEME" ($theme | safeHTML) "platform" ($platform | safeHTML) "theme" ($theme | safeHTML)) | safeHTML }}
+  </p>
+</footer>

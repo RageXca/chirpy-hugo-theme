@@ -1,0 +1,27 @@
+{{- $ctx := . -}}
+{{- $older := "" }}{{ $newer := "" -}}
+{{- with $ctx.Prev }}{{ if lt .Date.Unix $ctx.Date.Unix }}{{ $older = . }}{{ else }}{{ $newer = . }}{{ end }}{{ end -}}
+{{- with $ctx.Next }}{{ if lt .Date.Unix $ctx.Date.Unix }}{{ $older = . }}{{ else }}{{ $newer = . }}{{ end }}{{ end }}
+<!-- Navigation buttons at the bottom of the post. -->
+
+<nav class="post-navigation d-flex justify-content-between" aria-label="Post Navigation">
+  {{- if $older }}
+    <a href="{{ $older.RelPermalink }}" class="btn btn-outline-primary" aria-label="{{ i18n "older" }}">
+      <p>{{ $older.Title }}</p>
+    </a>
+  {{- else }}
+    <div class="btn btn-outline-primary disabled" aria-label="{{ i18n "older" }}">
+      <p>-</p>
+    </div>
+  {{- end }}
+
+  {{- if $newer }}
+    <a href="{{ $newer.RelPermalink }}" class="btn btn-outline-primary" aria-label="{{ i18n "newer" }}">
+      <p>{{ $newer.Title }}</p>
+    </a>
+  {{- else }}
+    <div class="btn btn-outline-primary disabled" aria-label="{{ i18n "newer" }}">
+      <p>-</p>
+    </div>
+  {{- end }}
+</nav>

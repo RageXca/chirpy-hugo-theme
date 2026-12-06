@@ -1,0 +1,32 @@
+{{- /*
+  Resolve a post `image` front matter value (string or map) into src/alt/lqip.
+  Params: ctx (page). Returns: dict
+*/ -}}
+{{- $ctx := . -}}
+{{- $image := $ctx.Params.image -}}
+{{- $src := "" }}{{ $alt := "Preview Image" }}{{ $lqip := "" }}{{ $noBg := false -}}
+{{- with $image -}}
+  {{- if reflect.IsMap . -}}
+    {{- $src = .path | default "" -}}
+    {{- with .alt }}{{ $alt = . }}{{ end -}}
+    {{- with .lqip }}{{ $lqip = . }}{{ end -}}
+    {{- if .no_bg }}{{ $noBg = true }}{{ end -}}
+    {{- if not $src }}{{ $src = .src | default "" }}{{ end -}}
+  {{- else -}}
+    {{- $src = . -}}
+  {{- end -}}
+{{- end -}}
+{{- $subpath := $ctx.Params.media_subpath | default "" -}}
+{{- $final := "" -}}
+{{- with $src -}}
+  {{- $final = partial "func/media-url.html" (dict "src" . "subpath" $subpath "absolute" false) -}}
+{{- end -}}
+{{- $lqipFinal := "" -}}
+{{- with $lqip -}}
+  {{- if strings.Contains . "data:" -}}
+    {{- $lqipFinal = . -}}
+  {{- else -}}
+    {{- $lqipFinal = partial "func/media-url.html" (dict "src" . "subpath" $subpath "absolute" false) -}}
+  {{- end -}}
+{{- end -}}
+{{- return (dict "src" $final "alt" $alt "lqip" $lqipFinal "no_bg" $noBg) -}}

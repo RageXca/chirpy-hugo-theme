@@ -1,0 +1,31 @@
+{{- $ctx := . -}}
+{{- $title := printf "%s - %s" $ctx.Title site.Title | urlquery -}}
+{{- $url := $ctx.Permalink | urlquery -}}
+{{- $platforms := site.Params.share.platforms -}}
+<!-- Post sharing snippet -->
+
+<div class="share-wrapper d-flex align-items-center">
+  <span class="share-label text-muted">{{- i18n "share" -}}</span>
+  <span class="share-icons">
+    {{- range $platforms }}
+      {{- $type := .type }}
+      {{- $icon := .icon }}
+      {{- $link := .link | replaceRE "TITLE" $title | replaceRE "URL" $url }}
+      <a href="{{ $link }}" target="_blank" rel="noopener" data-bs-toggle="tooltip" data-bs-placement="top" title="{{ $type }}" aria-label="{{ $type }}">
+        <i class="fa-fw {{ $icon }}"></i>
+      </a>
+    {{- end }}
+
+    <button
+      id="copy-link"
+      aria-label="Copy link"
+      class="btn small"
+      data-bs-toggle="tooltip"
+      data-bs-placement="top"
+      title="{{ i18n "share_link_title" }}"
+      data-title-succeed="{{ i18n "share_link_succeed" }}"
+    >
+      <i class="fa-fw fas fa-link pe-none fs-6"></i>
+    </button>
+  </span>
+</div>

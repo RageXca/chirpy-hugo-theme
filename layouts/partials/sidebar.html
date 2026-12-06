@@ -1,0 +1,121 @@
+{{- $cur := .RelPermalink -}}
+<!-- The Side Bar -->
+
+<aside aria-label="Sidebar" id="sidebar" class="d-flex flex-column align-items-end">
+  <header class="profile-wrapper">
+    <a href="{{ "/" | relLangURL }}" id="avatar" class="rounded-circle">
+      {{- $avatar := partial "func/avatar.html" . -}}
+      {{- with $avatar }}
+        <img src="{{ . }}" width="112" height="112" alt="avatar" onerror="this.style.display='none'">
+      {{- end }}
+    </a>
+
+    <a class="site-title d-block" href="{{ "/" | relLangURL }}">{{ site.Title }}</a>
+    {{- with site.Params.tagline }}
+    <p class="site-subtitle fst-italic mb-0">{{ . }}</p>
+    {{- end }}
+  </header>
+  <!-- .profile-wrapper -->
+
+  <nav class="flex-column flex-grow-1 w-100 ps-0">
+    <ul class="nav">
+      <!-- home -->
+      <li class="nav-item{{ if .IsHome }} active{{ end }}">
+        <a href="{{ "/" | relLangURL }}" class="nav-link">
+          <i class="fa-fw fas fa-home"></i>
+          <span>{{ i18n "home" | upper }}</span>
+        </a>
+      </li>
+      <!-- the real tabs -->
+      {{- range site.Menus.main }}
+        {{- $url := .URL }}
+        {{- with .Page }}{{ $url = .RelPermalink }}{{ end }}
+        <li class="nav-item{{ if eq (strings.TrimSuffix "/" $url) (strings.TrimSuffix "/" $cur) }} active{{ end }}">
+          <a href="{{ $url | relLangURL }}" class="nav-link">
+            <i class="fa-fw {{ .Params.icon | default "fas fa-link" }}"></i>
+            <span>{{ .Name | upper }}</span>
+          </a>
+        </li>
+        <!-- .nav-item -->
+      {{- end }}
+    </ul>
+  </nav>
+
+  <div class="sidebar-bottom d-flex flex-wrap align-items-center w-100">
+    {{- $mode := site.Params.theme_mode | default "" }}
+    {{- if not (in (slice "light" "dark") $mode) }}
+      {{- $iconSystem := `<i class="fa-solid fa-display" data-theme-mode="system"></i>` }}
+      {{- $iconLight := `<i class="fa-regular fa-sun" data-theme-mode="light"></i>` }}
+      {{- $iconDark := `<i class="fa-regular fa-moon" data-theme-mode="dark"></i>` }}
+
+      <div class="btn-group dropup">
+        <button
+          type="button"
+          class="btn btn-link nav-link"
+          aria-label="Switch Mode"
+          id="mode-toggle"
+          data-bs-toggle="dropdown"
+        >
+          {{- $iconLight | safeHTML }}{{ $iconDark | safeHTML }}{{ $iconSystem | safeHTML }}
+        </button>
+        <ul class="dropdown-menu rounded-3 mb-1 p-1">
+          <li>
+            <button class="dropdown-item d-flex align-items-center" type="button" data-theme-mode="light">
+              {{- $iconLight | safeHTML }}{{ i18n "theme_light" }}
+            </button>
+          </li>
+          <li>
+            <button class="dropdown-item d-flex align-items-center" type="button" data-theme-mode="dark">
+              {{- $iconDark | safeHTML }}{{ i18n "theme_dark" }}
+            </button>
+          </li>
+          <li>
+            <button class="dropdown-item d-flex align-items-center" type="button" data-theme-mode="system">
+              {{- $iconSystem | safeHTML }}{{ i18n "theme_system" }}
+            </button>
+          </li>
+        </ul>
+      </div>
+
+      {{- if site.Params.contact }}
+        <span class="icon-border"></span>
+      {{- end }}
+    {{- end }}
+
+    {{- range site.Params.contact }}
+      {{- $entry := . }}
+      {{- $url := "" }}
+      {{- $type := $entry.type }}
+      {{- if eq $type "github" }}
+        {{- with site.Params.github }}{{ with .username }}{{ $url = printf "https://github.com/%s" . }}{{ end }}{{ end }}
+      {{- else if eq $type "twitter" }}
+        {{- with site.Params.twitter }}{{ with .username }}{{ $url = printf "https://twitter.com/%s" . }}{{ end }}{{ end }}
+      {{- else if eq $type "email" }}
+        {{- with site.Params.social }}{{ with .email }}
+          {{- $email := split . "@" }}
+          {{- $url = printf "javascript:void(location.href = 'mailto:' + ['%s','%s'].join('@'))" (index $email 0) (index $email 1) }}
+        {{- end }}{{ end }}
+      {{- else if eq $type "rss" }}
+        {{- $url = "index.xml" | relLangURL }}
+      {{- else }}
+        {{- $url = .url | default "" }}
+      {{- end }}
+
+      {{- with $url }}
+        {{- $relTypes := slice }}
+        {{- if not $entry.noblank }}{{ $relTypes = $relTypes | append "noopener" | append "noreferrer" }}{{ end }}
+        {{- if eq $type "mastodon" }}{{ $relTypes = $relTypes | append "me" }}{{ end }}
+        <a
+          href="{{ . | safeURL }}"
+          aria-label="{{ $type }}"
+          {{- if not $entry.noblank }} target="_blank"{{ end }}
+          {{- with $relTypes }} rel="{{ delimit . " " }}"{{ end }}
+        >
+          <i class="{{ $entry.icon | default "fas fa-link" }}"></i>
+        </a>
+      {{- end }}
+    {{- end }}
+  </div>
+  <!-- .sidebar-bottom -->
+</aside>
+<!-- #sidebar -->

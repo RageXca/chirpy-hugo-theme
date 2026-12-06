@@ -1,0 +1,10 @@
+{{- $ctx := . -}}
+{{- $enable := false -}}
+{{- $pageToc := true -}}
+{{- if isset $ctx.Params "toc" }}{{ $pageToc = $ctx.Params.toc }}{{ end -}}
+{{- if and site.Params.toc $pageToc (eq $ctx.Kind "page") -}}
+  {{- if or (strings.Contains $ctx.Content "<h2") (strings.Contains $ctx.Content "<h3") -}}
+    {{- $enable = true -}}
+  {{- end -}}
+{{- end -}}
+{{- return $enable -}}
