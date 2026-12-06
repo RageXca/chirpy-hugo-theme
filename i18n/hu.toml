@@ -1,0 +1,148 @@
+# Generated from upstream _data/locales/hu-HU.yml
+
+[layout_post]
+other = "Bejegyzés"
+
+[layout_category]
+other = "Kategória"
+
+[layout_tag]
+other = "Címke"
+
+[home]
+other = "Kezdőlap"
+
+[categories]
+other = "Kategóriák"
+
+[tags]
+other = "Címkék"
+
+[archives]
+other = "Archívum"
+
+[about]
+other = "Bemutatkozás"
+
+[search_hint]
+other = "keresés"
+
+[cancel]
+other = "Mégse"
+
+[no_results]
+other = "Hoppá! Nincs találat a keresésre."
+
+[lastmod]
+other = "Legutóbb frissítve"
+
+[trending_tags]
+other = "Népszerű Címkék"
+
+[toc]
+other = "Tartalom"
+
+[license_template]
+other = "A bejegyzést a szerző {{ .license }} licenc alatt engedélyezte."
+
+[license_name]
+other = "CC BY 4.0"
+
+[license_link]
+other = "https://creativecommons.org/licenses/by/4.0/"
+
+[copyright_brief]
+other = "Néhány jog fenntartva."
+
+[copyright_verbose]
+other = "Az oldalon található tartalmak Creative Commons Attribution 4.0 International (CC BY 4.0) licenccel rendelkeznek, hacsak másképp nincs jelezve."
+
+[meta_template]
+other = "Készítve {{ .theme }} témával a {{ .platform }} platformra."
+
+[not_found_statement]
+other = "Sajnáljuk, az URL-t rosszul helyeztük el, vagy valami nem létezőre mutat."
+
+[update_found]
+other = "Új tartalom található"
+
+[update]
+other = "Frissítés"
+
+[theme_light]
+other = "Világos"
+
+[theme_dark]
+other = "Sötét"
+
+[theme_system]
+other = "Rendszer"
+
+[written_by]
+other = "Szerző"
+
+[posted]
+other = "Létrehozva"
+
+[updated]
+other = "Frissítve"
+
+[words]
+other = "szó"
+
+[pageview_measure]
+other = "látogató"
+
+[read_time_unit]
+other = "perc"
+
+[read_time_prompt]
+other = "elolvasni"
+
+[edit_post]
+other = "Szerkesztés"
+
+[further_reading]
+other = "További olvasnivaló"
+
+[share]
+other = "Megosztás"
+
+[newer]
+other = "Újabb"
+
+[older]
+other = "Régebbi"
+
+[copied]
+other = "Másolva!"
+
+[share_link_title]
+other = "Link másolása"
+
+[share_link_succeed]
+other = "Link sikeresen másolva!"
+
+[category_singular]
+other = "kategória"
+
+[category_plural]
+other = "kategória"
+
+[post_singular]
+other = "bejegyzés"
+
+[post_plural]
+other = "bejegyzés"
+
+[date_format_dayjs]
+other = "YYYY. MMMM D."
+
+[date_format_dayjs_archives]
+other = "MMM"
+
+[date_format]
+other = "2006. January. 2."
+
+[date_format_archives]
+other = "January"

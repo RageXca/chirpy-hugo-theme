@@ -1,14 +1,19 @@
+/**
+ * Service worker registration + update prompt.
+ * Port of `_javascript/pwa/app.js`. Configuration comes from data attributes on
+ * the script tag (Hugo has no Jekyll URL-parameter trick).
+ *
+ *   <script src=".../app.min.js" data-register="true" data-sw="/sw.js"></script>
+ */
 import Toast from 'bootstrap/js/src/toast';
 
 if ('serviceWorker' in navigator) {
-  // Get Jekyll config from URL parameters
-  const src = new URL(document.currentScript.src);
-  const register = src.searchParams.get('register');
-  const baseUrl = src.searchParams.get('baseurl');
+  const script = document.currentScript;
+  const register = !script || script.dataset.register !== 'false';
+  const swUrl = (script && script.dataset.sw) || '/sw.js';
+  const $notification = document.getElementById('notification');
 
-  if (register) {
-    const swUrl = `${baseUrl}/sw.min.js`;
-    const $notification = document.getElementById('notification');
+  if (register && $notification) {
     const $btnUpdate = $notification.querySelector('[aria-label="Update"]');
     const popupWindow = Toast.getOrCreateInstance($notification);
 
@@ -20,10 +25,8 @@ if ('serviceWorker' in navigator) {
 
       registration.addEventListener('updatefound', () => {
         registration.installing.addEventListener('statechange', () => {
-          if (registration.waiting) {
-            if (navigator.serviceWorker.controller) {
-              popupWindow.show();
-            }
+          if (registration.waiting && navigator.serviceWorker.controller) {
+            popupWindow.show();
           }
         });
       });
@@ -41,13 +44,13 @@ if ('serviceWorker' in navigator) {
     // Detect controller change and refresh all the opened tabs
     navigator.serviceWorker.addEventListener('controllerchange', () => {
       if (!refreshing) {
-        window.location.reload();
         refreshing = true;
+        window.location.reload();
       }
     });
   } else {
-    navigator.serviceWorker.getRegistrations().then(function (registrations) {
-      for (let registration of registrations) {
+    navigator.serviceWorker.getRegistrations().then((registrations) => {
+      for (const registration of registrations) {
         registration.unregister();
       }
     });

@@ -1,0 +1,38 @@
+{{- /* Video with optional alternate sources, poster and a caption.
+       Usage: {{< video src="/videos/clip.mp4" title="…" poster="/img/p.jpg" types="webm|ogv" autoplay=true loop=true muted=true >}} */ -}}
+{{- $src := .Get "src" -}}
+{{- if not (strings.Contains $src "://") -}}
+  {{- $src = partial "func/media-url.html" (dict "src" $src "subpath" .Page.Params.media_subpath "absolute" false) -}}
+{{- end -}}
+{{- $poster := .Get "poster" -}}
+{{- if $poster -}}
+  {{- if not (strings.Contains $poster "://") -}}
+    {{- $poster = partial "func/media-url.html" (dict "src" $poster "subpath" .Page.Params.media_subpath "absolute" false) -}}
+  {{- end -}}
+{{- end -}}
+{{- $attrs := slice "controls" -}}
+{{- if .Get "autoplay" }}{{ $attrs = $attrs | append "autoplay" }}{{ end -}}
+{{- if .Get "loop" }}{{ $attrs = $attrs | append "loop" }}{{ end -}}
+{{- if .Get "muted" }}{{ $attrs = $attrs | append "muted" }}{{ end -}}
+
+{{- $ext := strings.TrimPrefix "." (path.Ext $src) -}}
+{{- $types := slice $ext -}}
+{{- with .Get "types" -}}
+  {{- range split . "|" }}{{ $types = $types | append (strings.TrimSpace .) }}{{ end -}}
+{{- end -}}
+{{- $filepath := strings.TrimSuffix (printf ".%s" $ext) $src -}}
+
+<p>
+  <video class="embed-video file"{{ with $poster }} poster="{{ . }}"{{ end }} {{ delimit $attrs " " }}>
+    {{- range $types -}}
+      {{- $mime := . -}}
+      {{- range hugo.Data.media }}{{ if eq .extension $mime }}{{ $mime = .mime_type }}{{ end }}{{ end -}}
+      <source src="{{ printf "%s.%s" $filepath . }}" type="video/{{ $mime }}">
+    {{- end }}
+    Your browser does not support the video tag. Here is a
+    <a href="{{ $src }}">link to the video file</a> instead.
+  </video>
+  {{- with .Get "title" }}
+  <em>{{ . }}</em>
+  {{- end }}
+</p>

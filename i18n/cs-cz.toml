@@ -1,0 +1,142 @@
+# Generated from upstream _data/locales/cs-CZ.yml
+
+[layout_post]
+other = "Příspěvek"
+
+[layout_category]
+other = "Kategorie"
+
+[layout_tag]
+other = "Štítek"
+
+[home]
+other = "Domů"
+
+[categories]
+other = "Kategorie"
+
+[tags]
+other = "Štítky"
+
+[archives]
+other = "Archivy"
+
+[about]
+other = "O mně"
+
+[search_hint]
+other = "hledat"
+
+[cancel]
+other = "Zrušit"
+
+[no_results]
+other = "Ups! Žádný výsledek nenalezen."
+
+[lastmod]
+other = "Nedávno aktualizováno"
+
+[trending_tags]
+other = "Trendy štítky"
+
+[toc]
+other = "Obsah"
+
+[license_template]
+other = "Tento příspěvek je licencován pod {{ .license }} autorem."
+
+[license_name]
+other = "CC BY 4.0"
+
+[license_link]
+other = "https://creativecommons.org/licenses/by/4.0/"
+
+[copyright_brief]
+other = "Některá práva vyhrazena."
+
+[copyright_verbose]
+other = "Pokud není uvedeno jinak, jsou příspěvky na tomto webu licencovány pod licencí Creative Commons Attribution 4.0 International (CC BY 4.0) Licence autora."
+
+[meta_template]
+other = "Použití {{ .platform }} s motivem {{ .theme }}"
+
+[not_found_statement]
+other = "Omlouváme se, adresu URL jsme špatně umístili nebo odkazuje na něco, co neexistuje."
+
+[update_found]
+other = "Je tu nový obsah"
+
+[update]
+other = "Aktualizace"
+
+[theme_light]
+other = "Světlý"
+
+[theme_dark]
+other = "Tmavý"
+
+[theme_system]
+other = "Systém"
+
+[written_by]
+other = "Od"
+
+[posted]
+other = "Zveřejněno"
+
+[updated]
+other = "Aktualizováno"
+
+[words]
+other = "slova"
+
+[pageview_measure]
+other = "zhlednutí"
+
+[read_time_unit]
+other = "minut"
+
+[read_time_prompt]
+other = "čtení"
+
+[edit_post]
+other = "Uprav tento příspěvek"
+
+[further_reading]
+other = "Další čtení"
+
+[share]
+other = "Sdílet"
+
+[newer]
+other = "Novější"
+
+[older]
+other = "Starší"
+
+[copied]
+other = "Zkopírováno!"
+
+[share_link_title]
+other = "Kopírovat odkaz"
+
+[share_link_succeed]
+other = "Zkopírováno!"
+
+[post_singular]
+other = "příspěvěk"
+
+[post_plural]
+other = "příspěvky"
+
+[date_format_dayjs]
+other = "ll"
+
+[date_format_dayjs_archives]
+other = "MMM"
+
+[date_format]
+other = "Jan 2, 2006"
+
+[date_format_archives]
+other = "Jan"

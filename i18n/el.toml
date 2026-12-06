@@ -1,0 +1,148 @@
+# Generated from upstream _data/locales/el-GR.yml
+
+[layout_post]
+other = "Δημοσίευση"
+
+[layout_category]
+other = "Κατηγορία"
+
+[layout_tag]
+other = "Ετικέτα"
+
+[home]
+other = "Home"
+
+[categories]
+other = "Κατηγορίες"
+
+[tags]
+other = "Ετικέτες"
+
+[archives]
+other = "Αρχεία"
+
+[about]
+other = "Σχετικά"
+
+[search_hint]
+other = "αναζήτηση"
+
+[cancel]
+other = "Ακύρωση"
+
+[no_results]
+other = "Oops! Κανένα αποτέλεσμα δεν βρέθηκε."
+
+[lastmod]
+other = "Σχετικά ενημερωμένα"
+
+[trending_tags]
+other = "Ετικέτες τάσης"
+
+[toc]
+other = "Περιεχόμενα"
+
+[license_template]
+other = "Η δημοσίευση αυτή βρίσκεται υπο την άδεια {{ .license }} Greekforce1821."
+
+[license_name]
+other = "CC BY 4.0"
+
+[license_link]
+other = "https://creativecommons.org/licenses/by/4.0/"
+
+[copyright_brief]
+other = "Ορισμένα δικαιώματα reserved."
+
+[copyright_verbose]
+other = "Εκτός αλλού ή οπουδήποτε αλλού, τα blog posts σε αυτήν την σελίδα βρίσκονται υπο την άδεια Creative Commons Attribution 4.0 International (CC BY 4.0) του δημιουργού."
+
+[meta_template]
+other = "Αξιοποιώντας την {{ .platform }} theme {{ .theme }}"
+
+[not_found_statement]
+other = "Συγνώμη, έχουμε τοποθετήσει λάθος αυτήν την διεύθυνση URL ή υποδεικνύει κάτι που δεν υπάρχει."
+
+[update_found]
+other = "Νέο περιεχόμενο διαθέσιμο"
+
+[update]
+other = "Ενημέρωση"
+
+[theme_light]
+other = "Φωτεινό"
+
+[theme_dark]
+other = "Σκοτεινό"
+
+[theme_system]
+other = "Σύστημα"
+
+[written_by]
+other = "Από"
+
+[posted]
+other = "Δημοσιεύθηκε"
+
+[updated]
+other = "Ενημερώθηκε"
+
+[words]
+other = "λέξεις"
+
+[pageview_measure]
+other = "προβολές"
+
+[read_time_unit]
+other = "Λεπτά"
+
+[read_time_prompt]
+other = "διαβάσματος"
+
+[edit_post]
+other = "Επεξεργασία αυτής της δημοσίευσης"
+
+[further_reading]
+other = "Περισσότερα"
+
+[share]
+other = "Κοινοποιήστε"
+
+[newer]
+other = "Νεότερα"
+
+[older]
+other = "Παλαιότερα"
+
+[copied]
+other = "Αντιγράφθηκε!"
+
+[share_link_title]
+other = "Αντιγραφή συνδέσμου"
+
+[share_link_succeed]
+other = "Η διεύθυνση αντιγράφθηκε με επιτυχία!"
+
+[category_singular]
+other = "Κατηγορία"
+
+[category_plural]
+other = "Κατηγορίες"
+
+[post_singular]
+other = "Δημοσίευση"
+
+[post_plural]
+other = "Δημοσιεύσεις"
+
+[date_format_dayjs]
+other = "ll"
+
+[date_format_dayjs_archives]
+other = "MMM"
+
+[date_format]
+other = "Jan 2, 2006"
+
+[date_format_archives]
+other = "Jan"

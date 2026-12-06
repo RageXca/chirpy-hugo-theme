@@ -1,0 +1,148 @@
+# Generated from upstream _data/locales/ps‑AF.yml
+
+[layout_post]
+other = "لیکنه"
+
+[layout_category]
+other = "وېشنيزه"
+
+[layout_tag]
+other = "ټګ"
+
+[home]
+other = "کورپاڼه"
+
+[categories]
+other = "وېشنيزې"
+
+[tags]
+other = "ټګونه"
+
+[archives]
+other = "آرشيف"
+
+[about]
+other = "په اړه"
+
+[search_hint]
+other = "لټون"
+
+[cancel]
+other = "لغوه"
+
+[no_results]
+other = "ها! هېڅ پایله ونه موندل شوه."
+
+[lastmod]
+other = "وروستی تازه"
+
+[trending_tags]
+other = "مشهور ټګونه"
+
+[toc]
+other = "منځپانګه"
+
+[license_template]
+other = "دا لیکنه د {{ .license }} جواز لاندې د لیکوال له خوا خپره شوې ده."
+
+[license_name]
+other = "CC BY 4.0"
+
+[license_link]
+other = "https://creativecommons.org/licenses/by/4.0/"
+
+[copyright_brief]
+other = "ځینې حقونه خوندي دي."
+
+[copyright_verbose]
+other = "تر هغه ځایه چې بل ډول نه وي یاد شوي، د دې سایټ لیکنې د لیکوال له خوا د کریټېو کامنز د انتساب 4.0 نړیوال (CC BY 4.0) جواز لاندې خپرېږي."
+
+[meta_template]
+other = "د {{ .platform }} لپاره د {{ .theme }} موضوع کاروي."
+
+[not_found_statement]
+other = "بښنه غواړو، دغه URL ناسم دی یا هغه څه ته اشاره کوي چې شتون نه لري."
+
+[update_found]
+other = "نوې منځپانګه شتون لري"
+
+[update]
+other = "تازه"
+
+[theme_light]
+other = "روښانه"
+
+[theme_dark]
+other = "تیاره"
+
+[theme_system]
+other = "سیستم"
+
+[written_by]
+other = "لیکوال"
+
+[posted]
+other = "خپره شوې"
+
+[updated]
+other = "تازه شوې"
+
+[words]
+other = "کلمې"
+
+[pageview_measure]
+other = "کتنې"
+
+[read_time_unit]
+other = "دقیقې"
+
+[read_time_prompt]
+other = "لوستل"
+
+[edit_post]
+other = "دغه لیکنه سمول"
+
+[further_reading]
+other = "نوره لوستنه"
+
+[share]
+other = "شریکول"
+
+[newer]
+other = "نوی"
+
+[older]
+other = "زوړ"
+
+[copied]
+other = "کاپي شو!"
+
+[share_link_title]
+other = "لینک کاپي کړئ"
+
+[share_link_succeed]
+other = "لینک بریالي کاپي شو!"
+
+[category_singular]
+other = "وېشنيزه"
+
+[category_plural]
+other = "وېشنيزې"
+
+[post_singular]
+other = "لیکنه"
+
+[post_plural]
+other = "لیکنې"
+
+[date_format_dayjs]
+other = "ll"
+
+[date_format_dayjs_archives]
+other = "MMM"
+
+[date_format]
+other = "Jan 2, 2006"
+
+[date_format_archives]
+other = "Jan"

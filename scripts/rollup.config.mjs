@@ -17,7 +17,7 @@ console.log(`> Directory "${DIST}" has been cleaned.`);
 
 let hasWatched = false;
 
-function build(filename, { src = SRC, outputName = null } = {}) {
+function build(filename, { src = SRC, outputName = null, file = null } = {}) {
   const shouldWatch = hasWatched ? false : true;
 
   if (!hasWatched) {
@@ -27,7 +27,7 @@ function build(filename, { src = SRC, outputName = null } = {}) {
   return {
     input: `${src}/${filename}.js`,
     output: {
-      file: `${DIST}/${filename}.min.js`,
+      file: file || `${DIST}/${filename}.min.js`,
       format: 'iife',
       ...(outputName !== null && { name: outputName }),
       banner,
@@ -56,5 +56,6 @@ export default [
   build('page'),
   build('post'),
   build('misc'),
-  build('theme', { outputName: 'Theme' })
+  build('theme', { outputName: 'Theme' }),
+  build('app', { src: `${SRC}/pwa` })
 ];

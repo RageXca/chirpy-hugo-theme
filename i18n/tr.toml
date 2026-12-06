@@ -1,0 +1,124 @@
+# Generated from upstream _data/locales/tr-TR.yml
+
+[layout_post]
+other = "Gönderi"
+
+[layout_category]
+other = "Kategori"
+
+[layout_tag]
+other = "Etiket"
+
+[home]
+other = "Ana Sayfa"
+
+[categories]
+other = "Kategoriler"
+
+[tags]
+other = "Etiketler"
+
+[archives]
+other = "Arşiv"
+
+[about]
+other = "Hakkında"
+
+[search_hint]
+other = "Ara..."
+
+[cancel]
+other = "İptal"
+
+[no_results]
+other = "Hop! Öyle bir şey bulamadım."
+
+[lastmod]
+other = "Son Güncellenenler"
+
+[trending_tags]
+other = "Yükselen Etiketler"
+
+[toc]
+other = "İçindekiler"
+
+[license_template]
+other = "Bu gönderi {{ .license }} lisansı altındadır."
+
+[license_name]
+other = "CC BY 4.0"
+
+[license_link]
+other = "https://creativecommons.org/licenses/by/4.0/deed.tr"
+
+[copyright_brief]
+other = "Bazı hakları saklıdır."
+
+[copyright_verbose]
+other = "Aksi belirtilmediği sürece, bu sitedeki gönderiler Creative Commons Atıf 4.0 Uluslararası (CC BY 4.0) Lisansı altındadır. Kısaca sayfa linkini vererek değiştirebilir / paylaşabilirsiniz."
+
+[meta_template]
+other = "{{ .platform }} ve {{ .theme }} teması"
+
+[not_found_statement]
+other = "Üzgünüz, bu linki yanlış yerleştirdik veya var olmayan bir şeye işaret ediyor."
+
+[update_found]
+other = "Yeni içerik bulundu"
+
+[update]
+other = "Güncelle"
+
+[theme_light]
+other = "Açık"
+
+[theme_dark]
+other = "Koyu"
+
+[theme_system]
+other = "Sistem"
+
+[written_by]
+other = "Yazan"
+
+[posted]
+other = "Gönderim"
+
+[updated]
+other = "Güncelleme"
+
+[words]
+other = "sözcük"
+
+[pageview_measure]
+other = "görüntülenme"
+
+[read_time_unit]
+other = "dakikada"
+
+[read_time_prompt]
+other = "okunabilir"
+
+[edit_post]
+other = "Bu gönderiyi düzenle"
+
+[further_reading]
+other = "Benzer Gönderiler"
+
+[share]
+other = "Paylaş"
+
+[newer]
+other = "İleri"
+
+[older]
+other = "Geri"
+
+[copied]
+other = "Kopyalandı."
+
+[share_link_title]
+other = "Linki kopyala"
+
+[share_link_succeed]
+other = "Link kopyalandı."

@@ -1,0 +1,124 @@
+# Generated from upstream _data/locales/vi-VN.yml
+
+[layout_post]
+other = "Bài viết"
+
+[layout_category]
+other = "Danh mục"
+
+[layout_tag]
+other = "Thẻ"
+
+[home]
+other = "Trang chủ"
+
+[categories]
+other = "Các danh mục"
+
+[tags]
+other = "Các thẻ"
+
+[archives]
+other = "Lưu trữ"
+
+[about]
+other = "Giới thiệu"
+
+[search_hint]
+other = "tìm kiếm"
+
+[cancel]
+other = "Hủy"
+
+[no_results]
+other = "Không có kết quả tìm kiếm."
+
+[lastmod]
+other = "Mới cập nhật"
+
+[trending_tags]
+other = "Các thẻ thịnh hành"
+
+[toc]
+other = "Mục lục"
+
+[license_template]
+other = "Bài viết này được cấp phép bởi tác giả theo giấy phép {{ .license }}."
+
+[license_name]
+other = "CC BY 4.0"
+
+[license_link]
+other = "https://creativecommons.org/licenses/by/4.0/"
+
+[copyright_brief]
+other = "Một số quyền được bảo lưu."
+
+[copyright_verbose]
+other = "Trừ khi có ghi chú khác, các bài viết đăng trên trang này được cấp phép bởi tác giả theo giấy phép Creative Commons Attribution 4.0 International (CC BY 4.0)."
+
+[meta_template]
+other = "Trang web này được tạo bởi {{ .platform }} với chủ đề {{ .theme }}"
+
+[not_found_statement]
+other = "Xin lỗi, chúng tôi đã đặt nhầm URL hoặc đường dẫn trỏ đến một trang nào đó không tồn tại."
+
+[update_found]
+other = "Đã tìm thấy nội dung mới"
+
+[update]
+other = "Cập nhật"
+
+[theme_light]
+other = "Sáng"
+
+[theme_dark]
+other = "Tối"
+
+[theme_system]
+other = "Hệ thống"
+
+[written_by]
+other = "Viết bởi"
+
+[posted]
+other = "Đăng lúc"
+
+[updated]
+other = "Cập nhật lúc"
+
+[words]
+other = "từ"
+
+[pageview_measure]
+other = "lượt xem"
+
+[read_time_unit]
+other = "phút"
+
+[read_time_prompt]
+other = "đọc"
+
+[edit_post]
+other = "Chỉnh sửa bài viết này"
+
+[further_reading]
+other = "Bài viết liên quan"
+
+[share]
+other = "Chia sẻ"
+
+[newer]
+other = "Mới hơn"
+
+[older]
+other = "Cũ hơn"
+
+[copied]
+other = "Đã sao chép!"
+
+[share_link_title]
+other = "Sao chép đường dẫn"
+
+[share_link_succeed]
+other = "Đã sao chép đường dẫn thành công!"

@@ -1,0 +1,148 @@
+# Generated from upstream _data/locales/sl-SI.yml
+
+[layout_post]
+other = "Objava"
+
+[layout_category]
+other = "Kategorija"
+
+[layout_tag]
+other = "Oznaka"
+
+[home]
+other = "Domov"
+
+[categories]
+other = "Kategorije"
+
+[tags]
+other = "Oznake"
+
+[archives]
+other = "Arhiv"
+
+[about]
+other = "O meni"
+
+[search_hint]
+other = "išči"
+
+[cancel]
+other = "Prekliči"
+
+[no_results]
+other = "Ups! Vsebina ni bila najdena"
+
+[lastmod]
+other = "Nedavno Posodobljeno"
+
+[trending_tags]
+other = "Priljubljene Oznake"
+
+[toc]
+other = "Vsebina"
+
+[license_template]
+other = "Ta objava je licencirana pod :LICENCE_NAME s strani avtorja."
+
+[license_name]
+other = "CC BY 4.0"
+
+[license_link]
+other = "https://creativecommons.org/licenses/by/4.0/"
+
+[copyright_brief]
+other = "Nekatere pravice pridržane."
+
+[copyright_verbose]
+other = "Razen kjer navedeno drugače, vse objave spletnega dnevnika so licencirane pod Creative Commons Attribution 4.0 International (CC BY 4.0) s strani avtorja."
+
+[meta_template]
+other = "Uporabljena {{ .platform }} tema {{ .theme }}"
+
+[not_found_statement]
+other = "Oprostite, hiperpovezava je neustrezna ali vsebina ne obstajata."
+
+[update_found]
+other = "Nova vsebina je na voljo"
+
+[update]
+other = "Posodobi"
+
+[theme_light]
+other = "Svetla"
+
+[theme_dark]
+other = "Temna"
+
+[theme_system]
+other = "Sistemska"
+
+[written_by]
+other = "Od"
+
+[posted]
+other = "Objavljeno"
+
+[updated]
+other = "Posodobljeno"
+
+[words]
+other = "besede"
+
+[pageview_measure]
+other = "ogledi"
+
+[read_time_unit]
+other = "min"
+
+[read_time_prompt]
+other = "beri"
+
+[edit_post]
+other = "Uredi to objavo"
+
+[further_reading]
+other = "Nadaljnje branje"
+
+[share]
+other = "Deli"
+
+[newer]
+other = "Novejše"
+
+[older]
+other = "Starejše"
+
+[copied]
+other = "Kopirano!"
+
+[share_link_title]
+other = "Kopiraj povezavo"
+
+[share_link_succeed]
+other = "Povezava uspešno kopirana!"
+
+[category_singular]
+other = "kategorija"
+
+[category_plural]
+other = "kategorije"
+
+[post_singular]
+other = "objava"
+
+[post_plural]
+other = "objave"
+
+[date_format_dayjs]
+other = "ll"
+
+[date_format_dayjs_archives]
+other = "MMM"
+
+[date_format]
+other = "2 Jan, 2006"
+
+[date_format_archives]
+other = "Jan"

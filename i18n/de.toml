@@ -1,0 +1,142 @@
+# Generated from upstream _data/locales/de-DE.yml
+
+[layout_post]
+other = "Eintrag"
+
+[layout_category]
+other = "Kategorie"
+
+[layout_tag]
+other = "Tag"
+
+[home]
+other = "Startseite"
+
+[categories]
+other = "Kategorien"
+
+[tags]
+other = "Tags"
+
+[archives]
+other = "Archiv"
+
+[about]
+other = "Über"
+
+[search_hint]
+other = "Suche"
+
+[cancel]
+other = "Abbrechen"
+
+[no_results]
+other = "Ups! Keine Einträge gefunden."
+
+[lastmod]
+other = "Kürzlich aktualisiert"
+
+[trending_tags]
+other = "Beliebte Tags"
+
+[toc]
+other = "Inhalt"
+
+[license_template]
+other = "Dieser Eintrag ist vom Autor unter {{ .license }} lizensiert."
+
+[license_name]
+other = "CC BY 4.0"
+
+[license_link]
+other = "https://creativecommons.org/licenses/by/4.0/"
+
+[copyright_brief]
+other = "Einige Rechte vorbehalten."
+
+[copyright_verbose]
+other = "Alle Einträge auf dieser Seite stehen, soweit nicht anders angegeben, unter der Lizenz Creative Commons Attribution 4.0 (CC BY 4.0)."
+
+[meta_template]
+other = "Powered by {{ .platform }} with {{ .theme }} theme"
+
+[not_found_statement]
+other = "Entschuldigung, dieser Link verweist auf keine vorhandene Ressource."
+
+[update_found]
+other = "Neue Inhalte verfügbar"
+
+[update]
+other = "Neue Version"
+
+[theme_light]
+other = "Hell"
+
+[theme_dark]
+other = "Dunkel"
+
+[theme_system]
+other = "System"
+
+[written_by]
+other = "Von"
+
+[posted]
+other = "Veröffentlicht"
+
+[updated]
+other = "Aktualisiert"
+
+[words]
+other = "Wörter"
+
+[pageview_measure]
+other = "Aufrufe"
+
+[read_time_unit]
+other = "Minuten"
+
+[read_time_prompt]
+other = "Lesezeit"
+
+[edit_post]
+other = "Diesen Eintrag bearbeiten"
+
+[further_reading]
+other = "Weiterlesen"
+
+[share]
+other = "Teilen"
+
+[newer]
+other = "Nächster Eintrag"
+
+[older]
+other = "Eintrag vorher"
+
+[copied]
+other = "Kopiert!"
+
+[share_link_title]
+other = "Link kopieren"
+
+[share_link_succeed]
+other = "Link erfolgreich kopiert!"
+
+[category_singular]
+other = "Kategorie"
+
+[category_plural]
+other = "Kategorien"
+
+[post_singular]
+other = "Eintrag"
+
+[post_plural]
+other = "Einträge"
+
+[date_format_dayjs]
+other = "DD.MM.YYYY"
+
+[date_format]
+other = "02.01.2006"

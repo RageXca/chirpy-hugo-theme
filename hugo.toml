@@ -1,0 +1,16 @@
+# Theme-level defaults. Site configuration is merged on top of this file.
+
+[outputFormats.SW]
+  mediaType = "text/javascript"
+  baseName = "sw"
+  isPlainText = true
+  notAlternative = true
+
+[mediaTypes."application/manifest+json"]
+  suffixes = ["webmanifest"]
+
+[outputFormats.Manifest]
+  mediaType = "application/manifest+json"
+  baseName = "site"
+  isPlainText = true
+  notAlternative = true

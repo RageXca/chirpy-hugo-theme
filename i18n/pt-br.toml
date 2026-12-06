@@ -1,0 +1,124 @@
+# Generated from upstream _data/locales/pt-BR.yml
+
+[layout_post]
+other = "Post"
+
+[layout_category]
+other = "Categoria"
+
+[layout_tag]
+other = "Tag"
+
+[home]
+other = "Home"
+
+[categories]
+other = "Categorias"
+
+[tags]
+other = "Tags"
+
+[archives]
+other = "Arquivos"
+
+[about]
+other = "Sobre"
+
+[search_hint]
+other = "Buscar"
+
+[cancel]
+other = "Cancelar"
+
+[no_results]
+other = "Oops! Nenhum resultado encontrado."
+
+[lastmod]
+other = "Atualizados recentemente"
+
+[trending_tags]
+other = "Trending Tags"
+
+[toc]
+other = "Conteúdo"
+
+[license_template]
+other = "Esta postagem está licenciada sob {{ .license }} pelo autor."
+
+[license_name]
+other = "CC BY 4.0"
+
+[license_link]
+other = "https://creativecommons.org/licenses/by/4.0/"
+
+[copyright_brief]
+other = "Alguns direitos reservados."
+
+[copyright_verbose]
+other = "Exceto onde indicado de outra forma, as postagens do blog neste site são licenciadas sob a Creative Commons Attribution 4.0 International (CC BY 4.0) License pelo autor."
+
+[meta_template]
+other = "Feito com {{ .platform }} usando o tema {{ .theme }}"
+
+[not_found_statement]
+other = "Desculpe, a página não foi encontrada."
+
+[update_found]
+other = "Novo conteúdo encontrado"
+
+[update]
+other = "atualização"
+
+[theme_light]
+other = "Claro"
+
+[theme_dark]
+other = "Escuro"
+
+[theme_system]
+other = "Sistema"
+
+[written_by]
+other = "Por"
+
+[posted]
+other = "Postado em"
+
+[updated]
+other = "Atualizado"
+
+[words]
+other = "palavras"
+
+[pageview_measure]
+other = "visualizações"
+
+[read_time_unit]
+other = "min"
+
+[read_time_prompt]
+other = " de leitura"
+
+[edit_post]
+other = "Editar esta postagem"
+
+[further_reading]
+other = "Leia também"
+
+[share]
+other = "Compartilhar"
+
+[newer]
+other = "Próximo"
+
+[older]
+other = "Anterior"
+
+[copied]
+other = "Copiado!"
+
+[share_link_title]
+other = "Copie o link"
+
+[share_link_succeed]
+other = "Link copiado com sucesso!"

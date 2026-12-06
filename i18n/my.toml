@@ -1,0 +1,124 @@
+# Generated from upstream _data/locales/my-MM.yml
+
+[layout_post]
+other = "ပို့စ်"
+
+[layout_category]
+other = "ကဏ္ဍ"
+
+[layout_tag]
+other = "နာမ(တက်ဂ်)"
+
+[home]
+other = "အဓိကစာမျက်နှာ"
+
+[categories]
+other = "ကဏ္ဍများ"
+
+[tags]
+other = "နာမ(တက်ဂ်)များ"
+
+[archives]
+other = "မှတ်တမ်း​တိုက်"
+
+[about]
+other = "အကြောင်းအရာ"
+
+[search_hint]
+other = "ရှာဖွေမည်"
+
+[cancel]
+other = "ဖျက်သိမ်းမည်"
+
+[no_results]
+other = "အိုး! ဘာမှမရှိပါ"
+
+[lastmod]
+other = "မကြာသေးမီကမွမ်းမံထားသည်"
+
+[trending_tags]
+other = "ခေတ်စားနေသည့်တက်ဂ်များ"
+
+[toc]
+other = "အကြောင်းအရာများ"
+
+[license_template]
+other = "ဤပို့စ်သည်စာရေးသူ၏ {{ .license }} လိုင်စင်ရထားသည်။"
+
+[license_name]
+other = "CC BY 4.0"
+
+[license_link]
+other = "https://creativecommons.org/licenses/by/4.0/"
+
+[copyright_brief]
+other = "မူပိုင်ခွင့်အချို့ကို လက်ဝယ်ထားသည်။"
+
+[copyright_verbose]
+other = "အခြားမှတ်သားထားချက်များမှလွဲ၍ ဤဆိုက်ရှိ ဘလော့ဂ်ပို့စ်များသည် စာရေးသူ၏ Creative Commons Attribution 4.0 International (CC BY 4.0) အောက်တွင် လိုင်စင်ရထားပါသည်။"
+
+[meta_template]
+other = "Powered by {{ .platform }} with {{ .theme }} theme"
+
+[not_found_statement]
+other = "ဝမ်းနည်းပါသည်၊ ကျွန်ုပ်တို့သည် အဆိုပါ URL ကို မှားယွင်းစွာ နေရာချထားခြင်း သို့မဟုတ် ၎င်းသည် မရှိသောအရာကို ညွှန်ပြနေပါသည်။"
+
+[update_found]
+other = "အကြောင်းအရာအသစ် တွေ့ရှိပါသည်"
+
+[update]
+other = "အပ်ဒိတ်"
+
+[theme_light]
+other = "အလင်း"
+
+[theme_dark]
+other = "အမှောင်"
+
+[theme_system]
+other = "စနစ်"
+
+[written_by]
+other = "ကရေးသားခဲ့သည်။"
+
+[posted]
+other = "တင်ထားခဲ့သည်။"
+
+[updated]
+other = "မွမ်းမံထားခဲ့သည်။"
+
+[words]
+other = "စကားလုံးများ"
+
+[pageview_measure]
+other = "အမြင်များ"
+
+[read_time_unit]
+other = "မိနစ်"
+
+[read_time_prompt]
+other = "ဖတ်ပါမည်"
+
+[edit_post]
+other = "ဤပို့စ်ကို တည်းဖြတ်ပါ"
+
+[further_reading]
+other = "နောက်ထပ်ဖတ်ရန်"
+
+[share]
+other = "မျှဝေရန်"
+
+[newer]
+other = "အသစ်များ"
+
+[older]
+other = "အဟောင်းများ"
+
+[copied]
+other = "ကူးယူလိုက်ပြီ။"
+
+[share_link_title]
+other = "လင့်ခ်ကို ကူးယူရန်"
+
+[share_link_succeed]
+other = "လင့်ခ်ကို ကူးယူလိုက်ပြီ။"

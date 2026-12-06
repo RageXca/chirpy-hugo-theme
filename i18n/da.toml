@@ -1,0 +1,133 @@
+# Generated from upstream _data/locales/da-DK.yml
+
+[layout_post]
+other = "Opslag"
+
+[layout_category]
+other = "Kategori"
+
+[layout_tag]
+other = "Tag"
+
+[home]
+other = "Hjem"
+
+[categories]
+other = "Kategorier"
+
+[tags]
+other = "Tags"
+
+[archives]
+other = "Arkiv"
+
+[about]
+other = "Om siden"
+
+[search_hint]
+other = "søg"
+
+[cancel]
+other = "Afbryd"
+
+[no_results]
+other = "Ups! Ingen resultater fundet."
+
+[lastmod]
+other = "Senest opdateret"
+
+[trending_tags]
+other = "Populære tags"
+
+[toc]
+other = "Indhold"
+
+[license_template]
+other = "Dette opslag er licenseret under {{ .license }} af forfatteren."
+
+[license_name]
+other = "CC BY 4.0"
+
+[license_link]
+other = "https://creativecommons.org/licenses/by/4.0/"
+
+[copyright_brief]
+other = "Nogle rettigheder forbeholdes."
+
+[copyright_verbose]
+other = "Medmindre andet er angivet, er opslag på denne side beskyttet under Creative Commons Attribution 4.0 International (CC BY 4.0) licensen af forfatteren."
+
+[not_found_statement]
+other = "Beklager, vi har malpaceret denne URL, eller den peger på et sted, som ikke findes."
+
+[update_found]
+other = "Der er nyt indhold"
+
+[update]
+other = "Opdater"
+
+[theme_light]
+other = "Lys"
+
+[theme_dark]
+other = "Mørk"
+
+[theme_system]
+other = "System"
+
+[written_by]
+other = "Af"
+
+[posted]
+other = "Udgivet"
+
+[updated]
+other = "Opdateret"
+
+[words]
+other = "ord"
+
+[pageview_measure]
+other = "visninger"
+
+[read_time_unit]
+other = "min"
+
+[read_time_prompt]
+other = "læsetid"
+
+[edit_post]
+other = "Rediger dette opslag"
+
+[further_reading]
+other = "Læs videre"
+
+[share]
+other = "Del"
+
+[newer]
+other = "Nyere"
+
+[older]
+other = "Ældre"
+
+[copied]
+other = "Kopieret!"
+
+[share_link_title]
+other = "Kopier link"
+
+[share_link_succeed]
+other = "Link kopieret!"
+
+[category_singular]
+other = "kategori"
+
+[category_plural]
+other = "kategorier"
+
+[date_format_dayjs]
+other = "YYYY/MM/DD"
+
+[date_format]
+other = "2006/01/02"

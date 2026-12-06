@@ -26,12 +26,18 @@ hasCJKLanguage = false
 
 # `assets/js/data/search.json` → a JSON output format on the home page
 [outputs]
-  home = ["HTML", "JSON"]
+  home = ["HTML", "JSON", "SW", "Manifest", "RSS"]
   section = ["HTML"]
 
 [outputFormats.JSON]
   mediaType = "application/json"
   baseName = "index"
+
+# upstream `assets/feed.xml` → /feed.xml (Hugo defaults to /index.xml)
+[outputFormats.RSS]
+  mediaType = "application/rss+xml"
+  baseName = "feed"
+  rel = "alternate"
 
 [markup]
   [markup.goldmark]
@@ -159,6 +165,10 @@ hasCJKLanguage = false
 
   [params.pwa]
     enabled = false
+    [params.pwa.cache]
+      enabled = true
+      # URLs matching <SITE_URL>/<path>/* are never cached by the service worker
+      deny_paths = []
 
 [[menus.main]]
   name = "Categories"

@@ -1,0 +1,48 @@
+{{- /* Chirpy image with alignment/size/LQIP/caption.
+       Usage: {{< img src="/posts/x.png" alt="…" class="w-75 left" width=972 height=589 lqip="data:image/webp;base64,…" caption="…" >}}
+       Recognised classes: normal, left, right, light, dark, shadow, rounded-10, w-{25,50,75,100}. */ -}}
+{{- $ctx := .Page -}}
+{{- $src := .Get "src" -}}
+{{- $alt := .Get "alt" | default "image" -}}
+{{- $class := .Get "class" | default "" -}}
+{{- $width := .Get "width" -}}
+{{- $height := .Get "height" -}}
+{{- $lqip := .Get "lqip" -}}
+{{- $caption := .Get "caption" -}}
+{{- $title := .Get "title" -}}
+
+{{- $final := partial "func/media-url.html" (dict "src" $src "subpath" $ctx.Params.media_subpath "absolute" false) -}}
+{{- $lqipFinal := "" -}}
+{{- with $lqip -}}
+  {{- if strings.Contains . "data:" -}}
+    {{- $lqipFinal = . -}}
+  {{- else -}}
+    {{- $lqipFinal = partial "func/media-url.html" (dict "src" . "subpath" $ctx.Params.media_subpath "absolute" false) -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $wrapperClass := trim (printf " %s " $class) " " -}}
+{{- $imgClass := "" -}}
+{{- if $lqipFinal -}}
+  {{- $wrapperClass = printf "%s blur" $wrapperClass -}}
+  {{- $imgClass = "img-fluid" -}}
+{{- else -}}
+  {{- $wrapperClass = printf "%s shimmer" $wrapperClass -}}
+{{- end -}}
+
+{{- $size := "" -}}
+{{- with $width }}{{ $size = printf " width=\"%s\"" . }}{{ end -}}
+{{- with $height }}{{ $size = printf "%s height=\"%s\"" $size . }}{{ end -}}
+
+{{- if $lqipFinal }}
+<a href="{{ $final }}" class="popup img-link {{ $wrapperClass | strings.TrimSpace }}">
+  <img data-src="{{ $final }}" data-lqip="true" src="{{ $lqipFinal }}" alt="{{ $alt }}"{{ with $imgClass }} class="{{ . }}"{{ end }}{{ $size | safeHTMLAttr }}{{ with $title }} title="{{ . }}"{{ end }}>
+</a>
+{{- else }}
+<a href="{{ $final }}" class="popup img-link {{ $wrapperClass | strings.TrimSpace }}">
+  <img src="{{ $final }}" alt="{{ $alt }}" loading="lazy"{{ $size | safeHTMLAttr }}{{ with $title }} title="{{ . }}"{{ end }}>
+</a>
+{{- end }}
+{{- with $caption }}
+<em>{{ . }}</em>
+{{- end }}

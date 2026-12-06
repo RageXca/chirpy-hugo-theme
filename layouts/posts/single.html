@@ -1,7 +1,6 @@
 {{ define "main" }}
   {{- $enableToc := partial "func/toc-enabled.html" . -}}
   {{- $img := partial "func/image.html" . -}}
-  {{- $authors := .Params.authors | default .Params.author -}}
 
   <article class="px-1" data-toc="{{ $enableToc }}">
     <header>
@@ -38,23 +37,7 @@
           <!-- author(s) -->
           <span>
             {{ i18n "written_by" }}
-            <em>
-              {{- with $authors }}
-                {{- if reflect.IsSlice . }}
-                  {{- range $i, $a := . }}{{ if $i }}, {{ end }}{{ $a }}{{ end }}
-                {{- else }}
-                  {{ . }}
-                {{- end }}
-              {{- else }}
-                {{- with site.Params.social }}
-                  {{- if .links }}
-                    <a href="{{ index .links 0 }}">{{ .name }}</a>
-                  {{- else }}
-                    {{ .name }}
-                  {{- end }}
-                {{- end }}
-              {{- end }}
-            </em>
+            <em>{{ partial "func/authors.html" . }}</em>
           </span>
 
           <div>

@@ -1,0 +1,148 @@
+# Generated from upstream _data/locales/ar.yml
+
+[layout_post]
+other = "منشور"
+
+[layout_category]
+other = "فئة"
+
+[layout_tag]
+other = "وسم"
+
+[home]
+other = "الرئيسية"
+
+[categories]
+other = "الفئات"
+
+[tags]
+other = "الوسوم"
+
+[archives]
+other = "الأرشيف"
+
+[about]
+other = "حول"
+
+[search_hint]
+other = "بحث"
+
+[cancel]
+other = "إلغاء"
+
+[no_results]
+other = "نأسف! لا يوجد نتائج."
+
+[lastmod]
+other = "المحدثة مؤخرا"
+
+[trending_tags]
+other = "الوسوم الشائعة"
+
+[toc]
+other = "محتويات"
+
+[license_template]
+other = "هذا المنشور تحت ترخيص {{ .license }} بواسطة المؤلف."
+
+[license_name]
+other = "CC BY 4.0"
+
+[license_link]
+other = "https://creativecommons.org/licenses/by/4.0/"
+
+[copyright_brief]
+other = "بعض الحقوق محفوظة."
+
+[copyright_verbose]
+other = "ما لم يذكر خلاف ذلك ، يتم ترخيص منشورات المدونة على هذا الموقع بموجب ترخيص Creative Commons Attribution 4.0 International (CC BY 4.0) من قبل المؤلف."
+
+[meta_template]
+other = "باستخدام {{ .platform }} السمة {{ .theme }}"
+
+[not_found_statement]
+other = "عذرا, الرابط التالي غير صالح أو انه يشير إلى صفحة غير موجودة."
+
+[update_found]
+other = "يتوفر محتوى جديد"
+
+[update]
+other = "تحديث"
+
+[theme_light]
+other = "فاتح"
+
+[theme_dark]
+other = "داكن"
+
+[theme_system]
+other = "النظام"
+
+[written_by]
+other = "بواسطة"
+
+[posted]
+other = "نشّر"
+
+[updated]
+other = "حدّث"
+
+[words]
+other = "كلمات"
+
+[pageview_measure]
+other = "مشاهدات"
+
+[read_time_unit]
+other = "دقيقة"
+
+[read_time_prompt]
+other = "قراءة"
+
+[edit_post]
+other = "حرر هذا المنشور"
+
+[further_reading]
+other = "إقرأ المزيد"
+
+[share]
+other = "شارك"
+
+[newer]
+other = "الأجدد"
+
+[older]
+other = "الأقدم"
+
+[copied]
+other = "تم النسخ!"
+
+[share_link_title]
+other = "أنسخ الرابط"
+
+[share_link_succeed]
+other = "تم نسخ الرابط بنجاح!"
+
+[category_singular]
+other = "فئة"
+
+[category_plural]
+other = "فئات"
+
+[post_singular]
+other = "منشور"
+
+[post_plural]
+other = "منشورات"
+
+[date_format_dayjs]
+other = "ll"
+
+[date_format_dayjs_archives]
+other = "MMM"
+
+[date_format]
+other = "Jan 2, 2006"
+
+[date_format_archives]
+other = "Jan"

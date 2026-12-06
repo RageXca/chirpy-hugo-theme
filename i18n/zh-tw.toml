@@ -1,0 +1,130 @@
+# Generated from upstream _data/locales/zh-TW.yml
+
+[layout_post]
+other = "文章"
+
+[layout_category]
+other = "分類"
+
+[layout_tag]
+other = "標籤"
+
+[home]
+other = "首頁"
+
+[categories]
+other = "分類"
+
+[tags]
+other = "標籤"
+
+[archives]
+other = "封存"
+
+[about]
+other = "關於"
+
+[search_hint]
+other = "搜尋"
+
+[cancel]
+other = "取消"
+
+[no_results]
+other = "沒有搜尋結果"
+
+[lastmod]
+other = "最近更新"
+
+[trending_tags]
+other = "熱門標籤"
+
+[toc]
+other = "文章摘要"
+
+[license_template]
+other = "本文章以 {{ .license }} 授權"
+
+[license_name]
+other = "CC BY 4.0"
+
+[license_link]
+other = "https://creativecommons.org/licenses/by/4.0/"
+
+[copyright_brief]
+other = "保留部份權利。"
+
+[copyright_verbose]
+other = "除非另有說明，否則本網誌的文章均由作者按照姓名標示 4.0 國際 (CC BY 4.0) 授權條款進行授權。"
+
+[meta_template]
+other = "本網站使用 {{ .platform }} 產生，採用 {{ .theme }} 主題"
+
+[not_found_statement]
+other = "抱歉，您可能正在存取一個已被移動的 URL，或者它從未存在。"
+
+[update_found]
+other = "發現新內容"
+
+[update]
+other = "更新"
+
+[theme_light]
+other = "淺色"
+
+[theme_dark]
+other = "深色"
+
+[theme_system]
+other = "跟隨系統"
+
+[written_by]
+other = "作者"
+
+[posted]
+other = "發布於"
+
+[updated]
+other = "更新於"
+
+[words]
+other = "字"
+
+[pageview_measure]
+other = "次瀏覽"
+
+[read_time_unit]
+other = "分鐘"
+
+[read_time_prompt]
+other = "閱讀"
+
+[edit_post]
+other = "編輯此文"
+
+[further_reading]
+other = "相關文章"
+
+[share]
+other = "分享"
+
+[newer]
+other = "下一篇"
+
+[older]
+other = "上一篇"
+
+[copied]
+other = "已複製！"
+
+[share_link_title]
+other = "分享連結"
+
+[share_link_succeed]
+other = "已複製連結！"
+
+[date_format_dayjs]
+other = "YYYY/MM/DD"
+
+[date_format]
+other = "2006/01/02"

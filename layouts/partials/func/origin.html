@@ -1,0 +1,19 @@
+{{- /*
+  Resolve the third-party asset origin, mirroring upstream `_includes/origin-type.html`:
+  `cors` (CDN) by default, `basic` (self-hosted from static/lib) when
+  params.assets.self_host.enabled is true and the environment matches.
+  Returns the origin dict.
+*/ -}}
+{{- $type := "cors" -}}
+{{- with site.Params.assets -}}
+  {{- with .self_host -}}
+    {{- if .enabled -}}
+      {{- if .env -}}
+        {{- if eq .env hugo.Environment }}{{ $type = "basic" }}{{ end -}}
+      {{- else -}}
+        {{- $type = "basic" -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return index hugo.Data.origin $type -}}

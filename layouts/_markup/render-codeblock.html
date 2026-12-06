@@ -1,4 +1,4 @@
-{{- $lang := .Type | default "" -}}
+{{- $lang := .Type | default "plaintext" -}}
 {{- $code := .Inner -}}
 {{- $attrs := .Attributes | default dict -}}
 {{- $label := "" -}}
@@ -17,7 +17,7 @@
 {{- $inner := $hl.Inner -}}
 {{- $n := len (strings.Split (strings.TrimRight "\n" $code) "\n") -}}
 
-<div class="highlight">
+<div class="language-{{ $lang }} highlighter-rouge">
   <div class="code-header">
     <span data-label-text="{{ $label }}"><i class="{{ $icon }}"></i></span>
     <button aria-label="copy" data-title-succeed="{{ i18n "copied" }}"><i class="far fa-clipboard"></i></button>

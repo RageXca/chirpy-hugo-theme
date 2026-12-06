@@ -1,0 +1,136 @@
+# Generated from upstream _data/locales/bg-BG.yml
+
+[layout_post]
+other = "Публикация"
+
+[layout_category]
+other = "Категория"
+
+[layout_tag]
+other = "Таг"
+
+[home]
+other = "Начало"
+
+[categories]
+other = "Категории"
+
+[tags]
+other = "Тагове"
+
+[archives]
+other = "Архив"
+
+[about]
+other = "За мен"
+
+[search_hint]
+other = "търси"
+
+[cancel]
+other = "Отмени"
+
+[no_results]
+other = "Упс! Не са намерени резултати."
+
+[lastmod]
+other = "Наскоро обновени"
+
+[trending_tags]
+other = "Популярни тагове"
+
+[toc]
+other = "Съдържание"
+
+[license_template]
+other = "Тази публикация е лицензирана под {{ .license }} от автора."
+
+[license_name]
+other = "CC BY 4.0"
+
+[license_link]
+other = "https://creativecommons.org/licenses/by/4.0/"
+
+[copyright_brief]
+other = "Някои права запазени."
+
+[copyright_verbose]
+other = "Освен ако не е посочено друго, публикациите в блога на този сайт са лицензирани под лиценза Creative Commons Attribution 4.0 (CC BY 4.0) от автора."
+
+[meta_template]
+other = "Създадено чрез {{ .platform }} и {{ .theme }} тема"
+
+[not_found_statement]
+other = "Съжалявам, но на този URL адрес няма налично съдържание."
+
+[update_found]
+other = "Има ново съдържание"
+
+[update]
+other = "Обнови"
+
+[theme_light]
+other = "Светла"
+
+[theme_dark]
+other = "Тъмна"
+
+[theme_system]
+other = "Системна"
+
+[written_by]
+other = "Автор"
+
+[posted]
+other = "Публикувана"
+
+[updated]
+other = "Обновена"
+
+[words]
+other = "думи"
+
+[pageview_measure]
+other = "преглеждания"
+
+[read_time_unit]
+other = "мин"
+
+[read_time_prompt]
+other = "четиво"
+
+[edit_post]
+other = "Редактирай тази публикация"
+
+[further_reading]
+other = "Още за четене"
+
+[share]
+other = "Споделете"
+
+[newer]
+other = "По-нови"
+
+[older]
+other = "По-стари"
+
+[copied]
+other = "Копирано!"
+
+[share_link_title]
+other = "Копирай линк"
+
+[share_link_succeed]
+other = "Линкът е копиран успешно!"
+
+[category_singular]
+other = "категория"
+
+[category_plural]
+other = "категории"
+
+[post_singular]
+other = "публикация"
+
+[post_plural]
+other = "публикации"

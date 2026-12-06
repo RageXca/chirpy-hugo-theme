@@ -1,0 +1,148 @@
+# Generated from upstream _data/locales/sv-SE.yml
+
+[layout_post]
+other = "Inlägg"
+
+[layout_category]
+other = "Kategori"
+
+[layout_tag]
+other = "Tagga"
+
+[home]
+other = "Hem"
+
+[categories]
+other = "Kategorier"
+
+[tags]
+other = "Taggar"
+
+[archives]
+other = "Arkiv"
+
+[about]
+other = "Om"
+
+[search_hint]
+other = "sök"
+
+[cancel]
+other = "Avbryt"
+
+[no_results]
+other = "Hoppsan! Hittade inga sökträffar."
+
+[lastmod]
+other = "Senast uppdaterad"
+
+[trending_tags]
+other = "Trendande taggar"
+
+[toc]
+other = "Innehåll"
+
+[license_template]
+other = "Den här posten är publicerad under licensen {{ .license }} av författaren."
+
+[license_name]
+other = "CC BY 4.0"
+
+[license_link]
+other = "https://creativecommons.org/licenses/by/4.0/"
+
+[copyright_brief]
+other = "Vissa rättigheter är reserverade."
+
+[copyright_verbose]
+other = "Om inte annat anges är blogginläggen på denna webbplats licensierade\n under Creative Commons Attribution 4.0 International (CC BY 4.0) av författaren."
+
+[meta_template]
+other = "Byggd med {{ .platform }} och temat {{ .theme }}"
+
+[not_found_statement]
+other = "Ursäkta, vi har tappat bort den här webbadressen eller så pekar den på något som inte längre finns."
+
+[update_found]
+other = "Nytt innehåll hittades"
+
+[update]
+other = "Uppdatera sidan"
+
+[theme_light]
+other = "Ljust"
+
+[theme_dark]
+other = "Mörkt"
+
+[theme_system]
+other = "System"
+
+[written_by]
+other = "Av"
+
+[posted]
+other = "Postad"
+
+[updated]
+other = "Uppdaterad"
+
+[words]
+other = "ord"
+
+[pageview_measure]
+other = "visningar"
+
+[read_time_unit]
+other = "min"
+
+[read_time_prompt]
+other = "läsning"
+
+[edit_post]
+other = "Redigera detta inlägg"
+
+[further_reading]
+other = "Mer läsning"
+
+[share]
+other = "Dela"
+
+[newer]
+other = "Nyare"
+
+[older]
+other = "Äldre"
+
+[copied]
+other = "Kopierat!"
+
+[share_link_title]
+other = "Kopiera länk"
+
+[share_link_succeed]
+other = "Länken har kopierats!"
+
+[category_singular]
+other = "kategori"
+
+[category_plural]
+other = "kategorier"
+
+[post_singular]
+other = "inlägg"
+
+[post_plural]
+other = "inlägg"
+
+[date_format_dayjs]
+other = "ll"
+
+[date_format_dayjs_archives]
+other = "MMM"
+
+[date_format]
+other = "Jan 2, 2006"
+
+[date_format_archives]
+other = "Jan"

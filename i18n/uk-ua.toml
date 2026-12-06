@@ -1,0 +1,124 @@
+# Generated from upstream _data/locales/uk-UA.yml
+
+[layout_post]
+other = "Публікація"
+
+[layout_category]
+other = "Категорія"
+
+[layout_tag]
+other = "Тег"
+
+[home]
+other = "Домашня сторінка"
+
+[categories]
+other = "Категорії"
+
+[tags]
+other = "Теги"
+
+[archives]
+other = "Архів"
+
+[about]
+other = "Про сайт"
+
+[search_hint]
+other = "пошук"
+
+[cancel]
+other = "Скасувати"
+
+[no_results]
+other = "Ох! Нічого не знайдено."
+
+[lastmod]
+other = "Нещодавно оновлено"
+
+[trending_tags]
+other = "Популярні теги"
+
+[toc]
+other = "Зміст"
+
+[license_template]
+other = "Публікація захищена ліцензією {{ .license }}."
+
+[license_name]
+other = "CC BY 4.0"
+
+[license_link]
+other = "https://creativecommons.org/licenses/by/4.0/"
+
+[copyright_brief]
+other = "Деякі права захищено."
+
+[copyright_verbose]
+other = "Публікації на сайті захищено ліцензією Creative Commons Attribution 4.0 International (CC BY 4.0), якщо інше не вказано в тексті."
+
+[meta_template]
+other = "Powered by {{ .platform }} with {{ .theme }} theme"
+
+[not_found_statement]
+other = "Вибачте, це посилання вказує на ресурс, що не існує."
+
+[update_found]
+other = "Знайдено новий вміст"
+
+[update]
+other = "Оновлення"
+
+[theme_light]
+other = "Світла"
+
+[theme_dark]
+other = "Темна"
+
+[theme_system]
+other = "Системна"
+
+[written_by]
+other = "Автор"
+
+[posted]
+other = "Час публікації"
+
+[updated]
+other = "Оновлено"
+
+[words]
+other = "слів"
+
+[pageview_measure]
+other = "переглядів"
+
+[read_time_unit]
+other = "хвилин"
+
+[read_time_prompt]
+other = "читання"
+
+[edit_post]
+other = "Редагувати цей пост"
+
+[further_reading]
+other = "Вас також може зацікавити"
+
+[share]
+other = "Поділитися"
+
+[newer]
+other = "Попередня публікація"
+
+[older]
+other = "Наступна публікація"
+
+[copied]
+other = "Успішно скопійовано!"
+
+[share_link_title]
+other = "Скопіювати посилання"
+
+[share_link_succeed]
+other = "Посилання успішно скопійовано!"

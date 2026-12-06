@@ -1,6 +1,8 @@
 {{- $src := .Destination -}}
 {{- $alt := .Text | default "image" -}}
 {{- $title := .Title -}}
-<a href="{{ $src | safeURL }}" class="popup img-link shimmer">
-  <img src="{{ $src | safeURL }}" alt="{{ $alt }}" loading="lazy"{{ with $title }} title="{{ . }}"{{ end }}>
+{{- $subpath := .Page.Params.media_subpath | default "" -}}
+{{- $final := partial "func/media-url.html" (dict "src" $src "subpath" $subpath "absolute" false) -}}
+<a href="{{ $final | safeURL }}" class="popup img-link shimmer">
+  <img src="{{ $final | safeURL }}" alt="{{ $alt }}" loading="lazy"{{ with $title }} title="{{ . }}"{{ end }}>
 </a>

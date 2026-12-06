@@ -1,0 +1,124 @@
+# Generated from upstream _data/locales/id-ID.yml
+
+[layout_post]
+other = "Postingan"
+
+[layout_category]
+other = "Kategori"
+
+[layout_tag]
+other = "Tagar"
+
+[home]
+other = "Beranda"
+
+[categories]
+other = "Kategori"
+
+[tags]
+other = "Tagar"
+
+[archives]
+other = "Arsip"
+
+[about]
+other = "Tentang"
+
+[search_hint]
+other = "Cari"
+
+[cancel]
+other = "Batal"
+
+[no_results]
+other = "Ups! Tidak ada hasil yang ditemukan."
+
+[lastmod]
+other = "Postingan Terbaru"
+
+[trending_tags]
+other = "Tagar Terpopuler"
+
+[toc]
+other = "Konten"
+
+[license_template]
+other = "Postingan ini dilisensikan di bawah {{ .license }} oleh penulis."
+
+[license_name]
+other = "CC BY 4.0"
+
+[license_link]
+other = "https://creativecommons.org/licenses/by/4.0/"
+
+[copyright_brief]
+other = "Sebagian konten dilindungi."
+
+[copyright_verbose]
+other = "Kecuali jika dinyatakan, Postingan blog di situs ini dilisensikan di bawah Lisensi Creative Commons Attribution 4.0 International (CC BY 4.0) oleh penulis."
+
+[meta_template]
+other = "Didukung oleh {{ .platform }} dengan tema {{ .theme }}"
+
+[not_found_statement]
+other = "Maaf, kami gagal menemukan URL itu atau memang mengarah ke sesuatu yang tidak ada."
+
+[update_found]
+other = "Konten baru tersedia"
+
+[update]
+other = "Perbarui"
+
+[theme_light]
+other = "Terang"
+
+[theme_dark]
+other = "Gelap"
+
+[theme_system]
+other = "Sistem"
+
+[written_by]
+other = "Oleh"
+
+[posted]
+other = "Diterbitkan"
+
+[updated]
+other = "Diperbarui"
+
+[words]
+other = "kata"
+
+[pageview_measure]
+other = "dilihat"
+
+[read_time_unit]
+other = "menit"
+
+[read_time_prompt]
+other = "baca"
+
+[edit_post]
+other = "Sunting entri ini"
+
+[further_reading]
+other = "Postingan Lainya"
+
+[share]
+other = "Bagikan"
+
+[newer]
+other = "Terbaru"
+
+[older]
+other = "Terlama"
+
+[copied]
+other = "Disalin!"
+
+[share_link_title]
+other = "Salin tautan"
+
+[share_link_succeed]
+other = "Tautan berhasil disalin!"

@@ -1,0 +1,12 @@
+{{- /* Twitch video embed. `parent` is required by Twitch and derived from baseURL.
+       Usage: {{< twitch 123456789 >}} */ -}}
+{{- $id := .Get "id" | default (.Get 0) -}}
+{{- $host := (urls.Parse site.BaseURL).Host -}}
+<iframe
+  class="embed-video twitch"
+  loading="lazy"
+  src="https://player.twitch.tv/?video={{ $id }}&parent={{ $host }}"
+  frameborder="0"
+  allowfullscreen="true"
+  scrolling="no"
+></iframe>

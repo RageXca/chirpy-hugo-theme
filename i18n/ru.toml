@@ -1,0 +1,142 @@
+# Generated from upstream _data/locales/ru-RU.yml
+
+[layout_post]
+other = "Пост"
+
+[layout_category]
+other = "Категория"
+
+[layout_tag]
+other = "Тег"
+
+[home]
+other = "Главная"
+
+[categories]
+other = "Категории"
+
+[tags]
+other = "Теги"
+
+[archives]
+other = "Архив"
+
+[about]
+other = "О сайте"
+
+[search_hint]
+other = "поиск"
+
+[cancel]
+other = "Отмена"
+
+[no_results]
+other = "Упс! Ничего не найдено."
+
+[lastmod]
+other = "Недавно обновлено"
+
+[trending_tags]
+other = "Популярные теги"
+
+[toc]
+other = "Содержание"
+
+[license_template]
+other = "Авторский пост защищен лицензией {{ .license }}."
+
+[license_name]
+other = "CC BY 4.0"
+
+[license_link]
+other = "https://creativecommons.org/licenses/by/4.0/"
+
+[copyright_brief]
+other = "Некоторые права защищены."
+
+[copyright_verbose]
+other = "Если не указано иное, авторские посты на этом сайте защищены лицензией Creative Commons Attribution 4.0 International (CC BY 4.0)."
+
+[meta_template]
+other = "Использует тему {{ .theme }} для {{ .platform }}"
+
+[not_found_statement]
+other = "Извините, мы перепутали URL-адрес или он указывает на что-то несуществующее."
+
+[update_found]
+other = "Найден новый контент"
+
+[update]
+other = "Обновить"
+
+[theme_light]
+other = "Светлая"
+
+[theme_dark]
+other = "Темная"
+
+[theme_system]
+other = "Системная"
+
+[written_by]
+other = "Автор"
+
+[posted]
+other = "Опубликовано"
+
+[updated]
+other = "Обновлено"
+
+[words]
+other = "слов"
+
+[pageview_measure]
+other = "просмотров"
+
+[read_time_unit]
+other = "мин."
+
+[read_time_prompt]
+other = "чтения"
+
+[edit_post]
+other = "Редактировать этот пост"
+
+[further_reading]
+other = "Похожие посты"
+
+[share]
+other = "Поделиться"
+
+[newer]
+other = "Следующий пост"
+
+[older]
+other = "Предыдущий пост"
+
+[copied]
+other = "Скопировано!"
+
+[share_link_title]
+other = "Скопировать ссылку"
+
+[share_link_succeed]
+other = "Ссылка успешно скопирована!"
+
+[category_singular]
+other = "категория"
+
+[category_plural]
+other = "категории"
+
+[post_singular]
+other = "пост"
+
+[post_plural]
+other = "посты"
+
+[date_format_dayjs]
+other = "DD.MM.YYYY"
+
+[date_format]
+other = "02.01.2006"

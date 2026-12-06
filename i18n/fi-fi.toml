@@ -1,0 +1,148 @@
+# Generated from upstream _data/locales/fi-FI.yml
+
+[layout_post]
+other = "Julkaisu"
+
+[layout_category]
+other = "Kateogoria"
+
+[layout_tag]
+other = "Tagi"
+
+[home]
+other = "Koti"
+
+[categories]
+other = "Kateogoriat"
+
+[tags]
+other = "Tagit"
+
+[archives]
+other = "Arkistot"
+
+[about]
+other = "Minusta"
+
+[search_hint]
+other = "etsi"
+
+[cancel]
+other = "Peruuta"
+
+[no_results]
+other = "Hups! Ei tuloksia."
+
+[lastmod]
+other = "Viimeksi päivitetty"
+
+[trending_tags]
+other = "Trendaavat tagit"
+
+[toc]
+other = "Sisältö"
+
+[license_template]
+other = "Tämä julkaisu on lisenssoitu {{ .license }} julkaisijan toimesta."
+
+[license_name]
+other = "CC BY 4.0"
+
+[license_link]
+other = "https://creativecommons.org/licenses/by/4.0/"
+
+[copyright_brief]
+other = "Jotkut oikeudet pidätetään."
+
+[copyright_verbose]
+other = "Paitsi jos erikseen mainitaan on kaikki sisältö Creative Commons Attribution 4.0 International (CC BY 4.0) Lisensoitu kirjoittajan toimesta."
+
+[meta_template]
+other = "Käytetään {{ .platform }} iä Teema {{ .theme }}"
+
+[not_found_statement]
+other = "Valitettavasti tällä URL-osoitteella ei ole saatavilla sisältöä."
+
+[update_found]
+other = "Uutta sisältöä löytyi"
+
+[update]
+other = "Päivitä"
+
+[theme_light]
+other = "Vaalea"
+
+[theme_dark]
+other = "Tumma"
+
+[theme_system]
+other = "Järjestelmä"
+
+[written_by]
+other = "Kirjoittaja"
+
+[posted]
+other = "Julkaistu"
+
+[updated]
+other = "Päivitetty"
+
+[words]
+other = "sanaa"
+
+[pageview_measure]
+other = "katselukertoja"
+
+[read_time_unit]
+other = "minuuttia"
+
+[read_time_prompt]
+other = "lukea"
+
+[edit_post]
+other = "Muokkaa tätä julkaisua"
+
+[further_reading]
+other = "Jatka lukemista"
+
+[share]
+other = "Jaa"
+
+[newer]
+other = "Uudempi"
+
+[older]
+other = "Vanhempi"
+
+[copied]
+other = "Kopiotu!"
+
+[share_link_title]
+other = "Kopioi linkki"
+
+[share_link_succeed]
+other = "Linkki kopioitu onnistuneesti!"
+
+[category_singular]
+other = "kategoria"
+
+[category_plural]
+other = "kategoriat"
+
+[post_singular]
+other = "julkaisu"
+
+[post_plural]
+other = "julkaisut"
+
+[date_format_dayjs]
+other = "ll"
+
+[date_format_dayjs_archives]
+other = "MMM"
+
+[date_format]
+other = "Jan 2, 2006"
+
+[date_format_archives]
+other = "Jan"

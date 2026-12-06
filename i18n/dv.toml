@@ -1,0 +1,148 @@
+# Generated from upstream _data/locales/dv‑MV.yml
+
+[layout_post]
+other = "ޕޯސްޓް"
+
+[layout_category]
+other = "ނަތީޖާ"
+
+[layout_tag]
+other = "ޓެގް"
+
+[home]
+other = "ހުންނަ"
+
+[categories]
+other = "ނަތީޖާތައް"
+
+[tags]
+other = "ޓެގްތައް"
+
+[archives]
+other = "އާރޗިވްސް"
+
+[about]
+other = "އިންސާން"
+
+[search_hint]
+other = "ސާރޗް"
+
+[cancel]
+other = "ކެންސަލް"
+
+[no_results]
+other = "އޮޕްސް! އެއްވެސް ނުފެނުނީ."
+
+[lastmod]
+other = "އާދަމާ އޮޕްޑޭޓްކުރި"
+
+[trending_tags]
+other = "މަރާހު ޓެގްތައް"
+
+[toc]
+other = "ކޮންޓެންސް"
+
+[license_template]
+other = "މި ޕޯސްޓް {{ .license }} އިން ލައިސަންސްކުރާ ނުވަތަ މުޤައްރާއަށް."
+
+[license_name]
+other = "CC BY 4.0"
+
+[license_link]
+other = "https://creativecommons.org/licenses/by/4.0/"
+
+[copyright_brief]
+other = "އެކީ ބާރަށް ހުށަހަޅާ."
+
+[copyright_verbose]
+other = "އަދި އެ ރަނގަޅުގައި ނުލާހެވެސް، މި ސައިޓުގެ ޕޯސްޓްތައް މުޤައްރާއަށް Creative Commons Attribution 4.0 International (CC BY 4.0) ލައިސަންސްކުރަނީ."
+
+[meta_template]
+other = "{{ .platform }} އަށް {{ .theme }} ތީމް ބަލާލާށެވެ."
+
+[not_found_statement]
+other = "ސޯރީ، މި ޔޫ.އާރއެލް މަށެވެއްނެ ނުވަތަ އެކަމެއް ނުވެއެވެ."
+
+[update_found]
+other = "އައު ކޮންޓެންޓެއް ފެނިއްޖެ"
+
+[update]
+other = "އޮޕްޑޭޓް"
+
+[theme_light]
+other = "އަލި"
+
+[theme_dark]
+other = "އަނދިރި"
+
+[theme_system]
+other = "ސިސްޓަމް"
+
+[written_by]
+other = "ލެކްއޯލް"
+
+[posted]
+other = "ޕޯސްޓްކުރެވި"
+
+[updated]
+other = "އޮޕްޑޭޓްކުރެވި"
+
+[words]
+other = "ބަސް"
+
+[pageview_measure]
+other = "ބަނޑުކުރާ"
+
+[read_time_unit]
+other = "މިނެޓް"
+
+[read_time_prompt]
+other = "އިސްކާރު"
+
+[edit_post]
+other = "މި ޕޯސްޓް އެޑިޓް ކުރު"
+
+[further_reading]
+other = "އެއްޗެހި ފަހުރަށްދަން"
+
+[share]
+other = "ސެއާރް"
+
+[newer]
+other = "އަދާވަނަ"
+
+[older]
+other = "ކޮނޯނި"
+
+[copied]
+other = "ކޮޕީ ކުރެވި!"
+
+[share_link_title]
+other = "ލިންކް ކޮޕީ ކުރު"
+
+[share_link_succeed]
+other = "ލިންކް ހަދަންކުރެވި!"
+
+[category_singular]
+other = "ނަތީޖާ"
+
+[category_plural]
+other = "ނަތީޖާތައް"
+
+[post_singular]
+other = "ޕޯސްޓް"
+
+[post_plural]
+other = "ޕޯސްޓްތައް"
+
+[date_format_dayjs]
+other = "ll"
+
+[date_format_dayjs_archives]
+other = "MMM"
+
+[date_format]
+other = "Jan 2, 2006"
+
+[date_format_archives]
+other = "Jan"

@@ -1,0 +1,130 @@
+# Generated from upstream _data/locales/ko-KR.yml
+
+[layout_post]
+other = "포스트"
+
+[layout_category]
+other = "카테고리"
+
+[layout_tag]
+other = "태그"
+
+[home]
+other = "홈"
+
+[categories]
+other = "카테고리"
+
+[tags]
+other = "태그"
+
+[archives]
+other = "아카이브"
+
+[about]
+other = "정보"
+
+[search_hint]
+other = "검색"
+
+[cancel]
+other = "취소"
+
+[no_results]
+other = "검색 결과가 없습니다."
+
+[lastmod]
+other = "최근 업데이트"
+
+[trending_tags]
+other = "인기 태그"
+
+[toc]
+other = "바로가기"
+
+[license_template]
+other = "이 기사는 저작권자의 {{ .license }} 라이센스를 따릅니다."
+
+[license_name]
+other = "CC BY 4.0"
+
+[license_link]
+other = "https://creativecommons.org/licenses/by/4.0/"
+
+[copyright_brief]
+other = "일부 권리 보유"
+
+[copyright_verbose]
+other = "명시되지 않는 한 이 사이트의 블로그 게시물은 작성자의 Creative Commons Attribution 4.0 International(CC BY 4.0) 라이선스에 따라 사용이 허가되었습니다."
+
+[meta_template]
+other = "Powered by {{ .platform }} with {{ .theme }} theme"
+
+[not_found_statement]
+other = "해당 URL은 존재하지 않습니다."
+
+[update_found]
+other = "새 콘텐츠가 있습니다"
+
+[update]
+other = "업데이트"
+
+[theme_light]
+other = "라이트"
+
+[theme_dark]
+other = "다크"
+
+[theme_system]
+other = "시스템"
+
+[written_by]
+other = "By"
+
+[posted]
+other = "게시"
+
+[updated]
+other = "업데이트"
+
+[words]
+other = "단어"
+
+[pageview_measure]
+other = "조회"
+
+[read_time_unit]
+other = "분"
+
+[read_time_prompt]
+other = "읽는 시간"
+
+[edit_post]
+other = "이 글 편집"
+
+[further_reading]
+other = "관련된 글"
+
+[share]
+other = "공유하기"
+
+[newer]
+other = "다음 글"
+
+[older]
+other = "이전 글"
+
+[copied]
+other = "복사되었습니다!"
+
+[share_link_title]
+other = "링크 복사하기"
+
+[share_link_succeed]
+other = "링크가 복사되었습니다!"
+
+[date_format_dayjs]
+other = "YYYY/MM/DD"
+
+[date_format]
+other = "2006/01/02"

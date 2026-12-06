@@ -1,0 +1,148 @@
+# Generated from upstream _data/locales/nl-NL.yml
+
+[layout_post]
+other = "Post"
+
+[layout_category]
+other = "Categorie"
+
+[layout_tag]
+other = "Tag"
+
+[home]
+other = "Startpagina"
+
+[categories]
+other = "Categorieën"
+
+[tags]
+other = "Tags"
+
+[archives]
+other = "Archief"
+
+[about]
+other = "Over"
+
+[search_hint]
+other = "Zoek"
+
+[cancel]
+other = "Annuleer"
+
+[no_results]
+other = "Oops! Geen resultaat gevonden."
+
+[lastmod]
+other = "Recent Bijgewerkt"
+
+[trending_tags]
+other = "Trending Tags"
+
+[toc]
+other = "Inhoud"
+
+[license_template]
+other = "Alle posts zijn onder {{ .license }} gepubliceerd door de auteur."
+
+[license_name]
+other = "CC BY 4.0"
+
+[license_link]
+other = "https://creativecommons.org/licenses/by/4.0/"
+
+[copyright_brief]
+other = "Sommige rechten voorbehouden."
+
+[copyright_verbose]
+other = "Tenzij anders vermeld, alle posts zijn onder de Creative Commons Attribution 4.0 International (CC BY 4.0) gepubliceerd door de auteur."
+
+[meta_template]
+other = "Gebruikt {{ .theme }}"
+
+[not_found_statement]
+other = "Sorry, we hebben de URL verkeerd geplaatst of hij verwijst naar iets dat niet bestaat."
+
+[update_found]
+other = "Nieuwe inhoud gevonden"
+
+[update]
+other = "Update"
+
+[theme_light]
+other = "Licht"
+
+[theme_dark]
+other = "Donker"
+
+[theme_system]
+other = "Systeem"
+
+[written_by]
+other = "Door"
+
+[posted]
+other = "Posted"
+
+[updated]
+other = "Bijgewerkt"
+
+[words]
+other = "woorden"
+
+[pageview_measure]
+other = "Gelezen"
+
+[read_time_unit]
+other = "min"
+
+[read_time_prompt]
+other = "lees"
+
+[edit_post]
+other = "Bewerk dit bericht"
+
+[further_reading]
+other = "Verder Lezen"
+
+[share]
+other = "Deel"
+
+[newer]
+other = "Volgende"
+
+[older]
+other = "Vorige"
+
+[copied]
+other = "Gekopieerd!"
+
+[share_link_title]
+other = "Link kopiëren"
+
+[share_link_succeed]
+other = "Succesvol gekopieerd!"
+
+[category_singular]
+other = "categorie"
+
+[category_plural]
+other = "categorieën"
+
+[post_singular]
+other = "post"
+
+[post_plural]
+other = "posts"
+
+[date_format_dayjs]
+other = "ll"
+
+[date_format_dayjs_archives]
+other = "MMM"
+
+[date_format]
+other = "Jan 2, 2006"
+
+[date_format_archives]
+other = "Jan"

@@ -1,0 +1,148 @@
+# Generated from upstream _data/locales/ku-IQ.yml
+
+[layout_post]
+other = "بابەت"
+
+[layout_category]
+other = "هاوپۆل"
+
+[layout_tag]
+other = "تاگ"
+
+[home]
+other = "سەرەکی"
+
+[categories]
+other = "هاوپۆلەکان"
+
+[tags]
+other = "تاگەکان"
+
+[archives]
+other = "ئەرشیف"
+
+[about]
+other = "دەربارە"
+
+[search_hint]
+other = "گەڕان"
+
+[cancel]
+other = "هەڵوەشاندنەوە"
+
+[no_results]
+other = "ببوورە! هیچ ئەنجامێک نەدۆزرایەوە."
+
+[lastmod]
+other = "دوایین نوێکردنەوەکان"
+
+[trending_tags]
+other = "تاگە باوەکان"
+
+[toc]
+other = "ناوەڕۆک"
+
+[license_template]
+other = "ئەم بابەتە لەلایەن نووسەرەوە بە مۆڵەتی {{ .license }} بڵاوکراوەتەوە."
+
+[license_name]
+other = "CC BY 4.0"
+
+[license_link]
+other = "https://creativecommons.org/licenses/by/4.0/"
+
+[copyright_brief]
+other = "هەندێک مافی پارێزراوە."
+
+[copyright_verbose]
+other = "تەنها لەو شوێنانەی کە بە پێچەوانەوە ئاماژەی پێدراوە، بابەتەکانی بڵۆگ لەم سایتەدا لەژێر مۆڵەتی Creative Commons Attribution 4.0 International (CC BY 4.0) لەلایەن نووسەرەوە مۆڵەتیان پێدراوە."
+
+[meta_template]
+other = "بە بەکارهێنانی {{ .platform }} لەگەڵ ڕووکاری {{ .theme }}"
+
+[not_found_statement]
+other = "ببوورە، ئەم بەستەرە نادۆزرێتەوە یان ئاماژە بە شتێک دەکات کە بوونی نییە."
+
+[update_found]
+other = "ناوەڕۆکی نوێ بەردەستە"
+
+[update]
+other = "نوێکردنەوە"
+
+[theme_light]
+other = "ڕووناک"
+
+[theme_dark]
+other = "تاریک"
+
+[theme_system]
+other = "سیستەم"
+
+[written_by]
+other = "نووسەر"
+
+[posted]
+other = "بڵاوکراوەتەوە"
+
+[updated]
+other = "نوێکراوەتەوە"
+
+[words]
+other = "وشە"
+
+[pageview_measure]
+other = "بینین"
+
+[read_time_unit]
+other = "خولەک"
+
+[read_time_prompt]
+other = "خوێندنەوە"
+
+[edit_post]
+other = "ئەم بابەتە دەستکاری بکە"
+
+[further_reading]
+other = "بابەتی پەیوەندیدار"
+
+[share]
+other = "بڵاوکردنەوە"
+
+[newer]
+other = "نوێتر"
+
+[older]
+other = "کۆنتر"
+
+[copied]
+other = "کۆپی کرا!"
+
+[share_link_title]
+other = "کۆپی بەستەر"
+
+[share_link_succeed]
+other = "بەستەر بە سەرکەوتوویی کۆپی کرا!"
+
+[category_singular]
+other = "هاوپۆل"
+
+[category_plural]
+other = "هاوپۆل"
+
+[post_singular]
+other = "بابەت"
+
+[post_plural]
+other = "بابەت"
+
+[date_format_dayjs]
+other = "DD MMM, YYYY"
+
+[date_format_dayjs_archives]
+other = "MMM"
+
+[date_format]
+other = "02 Jan, 2006"
+
+[date_format_archives]
+other = "Jan"

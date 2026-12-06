@@ -1,0 +1,148 @@
+# Generated from upstream _data/locales/ur-PK.yml
+
+[layout_post]
+other = "تحریر"
+
+[layout_category]
+other = "زمرہ"
+
+[layout_tag]
+other = "ٹیگ"
+
+[home]
+other = "گھر"
+
+[categories]
+other = "زمروں"
+
+[tags]
+other = "ٹیگز"
+
+[archives]
+other = "محفوظات"
+
+[about]
+other = "تعارف"
+
+[search_hint]
+other = "تلاش"
+
+[cancel]
+other = "منسوخ"
+
+[no_results]
+other = "اوہ! کوئی نتیجہ نہیں ملا۔"
+
+[lastmod]
+other = "حال ہی میں اپ ڈیٹ"
+
+[trending_tags]
+other = "مقبول ٹیگز"
+
+[toc]
+other = "مواد"
+
+[license_template]
+other = "یہ تحریر {{ .license }} کے تحت مصنف کی جانب سے لائسنس یافتہ ہے۔"
+
+[license_name]
+other = "CC BY 4.0"
+
+[license_link]
+other = "https://creativecommons.org/licenses/by/4.0/"
+
+[copyright_brief]
+other = "کچھ حقوق محفوظ ہیں۔"
+
+[copyright_verbose]
+other = "جب تک کہ دوسری صورت میں ذکر نہ ہو، اس سائٹ کی تحریریں مصنف کی جانب سے تخلیقی العام انتساب 4.0 بین الاقوامی (CC BY 4.0) لائسنس کے تحت دستیاب ہیں۔"
+
+[meta_template]
+other = "{{ .platform }} کے لیے {{ .theme }} تھیم استعمال کیا جا رہا ہے۔"
+
+[not_found_statement]
+other = "معذرت، یہ URL غلط ہے یا جس چیز کی طرف اشارہ کر رہا ہے وہ موجود نہیں۔"
+
+[update_found]
+other = "نیا مواد مل گیا"
+
+[update]
+other = "اپ ڈیٹ"
+
+[theme_light]
+other = "روشن"
+
+[theme_dark]
+other = "تاریک"
+
+[theme_system]
+other = "سسٹم"
+
+[written_by]
+other = "از"
+
+[posted]
+other = "شائع شدہ"
+
+[updated]
+other = "اپ ڈیٹ شدہ"
+
+[words]
+other = "لفظ"
+
+[pageview_measure]
+other = "مشاہدات"
+
+[read_time_unit]
+other = "منٹ"
+
+[read_time_prompt]
+other = "پڑھیں"
+
+[edit_post]
+other = "اس تحریر میں ترمیم کریں"
+
+[further_reading]
+other = "مزید مطالعہ"
+
+[share]
+other = "شیئر"
+
+[newer]
+other = "نیا"
+
+[older]
+other = "پرانا"
+
+[copied]
+other = "کاپی ہو گیا!"
+
+[share_link_title]
+other = "لنک کاپی کریں"
+
+[share_link_succeed]
+other = "لنک کامیابی سے کاپی ہو گیا!"
+
+[category_singular]
+other = "زمرہ"
+
+[category_plural]
+other = "زمروں"
+
+[post_singular]
+other = "تحریر"
+
+[post_plural]
+other = "تحریریں"
+
+[date_format_dayjs]
+other = "ll"
+
+[date_format_dayjs_archives]
+other = "MMM"
+
+[date_format]
+other = "Jan 2, 2006"
+
+[date_format_archives]
+other = "Jan"

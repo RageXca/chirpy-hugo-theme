@@ -1,45 +1,56 @@
 <!-- JS selector for site. Ported from `_includes/js-selector.html`. -->
+{{- $origin := partial "func/origin.html" . -}}
 
-{{- $urls := slice "https://cdn.jsdelivr.net/npm/simple-jekyll-search@1/dest/simple-jekyll-search.min.js" -}}
+{{- $urls := slice $origin.search.js -}}
 {{- $isPost := eq .Kind "page" -}}
 {{- $isHome := .IsHome -}}
 
 {{- if or $isPost $isHome (eq .Kind "section") -}}
-  {{- $urls = $urls | append "https://cdn.jsdelivr.net/npm/loading-attribute-polyfill@2/dist/loading-attribute-polyfill.umd.min.js" -}}
+  {{- $urls = $urls | append (index $origin "lazy-polyfill").js -}}
   {{- if not $isHome -}}
-    {{- $urls = $urls | append "https://cdn.jsdelivr.net/npm/glightbox@3/dist/js/glightbox.min.js" -}}
-    {{- $urls = $urls | append "https://cdn.jsdelivr.net/npm/clipboard@2/dist/clipboard.min.js" -}}
+    {{- $urls = $urls | append $origin.glightbox.js -}}
+    {{- $urls = $urls | append $origin.clipboard.js -}}
   {{- end -}}
 {{- end -}}
 
 {{- if or $isHome $isPost (eq .Layout "archives") (eq .Kind "term") (eq .Kind "taxonomy") (eq .Kind "section") -}}
   {{- $locale := substr site.Language.Lang 0 2 -}}
-  {{- $urls = $urls | append "https://cdn.jsdelivr.net/npm/dayjs@1/dayjs.min.js" -}}
-  {{- $urls = $urls | append (printf "https://cdn.jsdelivr.net/npm/dayjs@1/locale/%s.js" $locale) -}}
-  {{- $urls = $urls | append "https://cdn.jsdelivr.net/npm/dayjs@1/plugin/relativeTime.js" -}}
-  {{- $urls = $urls | append "https://cdn.jsdelivr.net/npm/dayjs@1/plugin/localizedFormat.js" -}}
+  {{- $urls = $urls | append $origin.dayjs.js.common -}}
+  {{- $urls = $urls | append (replace $origin.dayjs.js.locale ":LOCALE" $locale) -}}
+  {{- $urls = $urls | append $origin.dayjs.js.relativeTime -}}
+  {{- $urls = $urls | append $origin.dayjs.js.localizedFormat -}}
 {{- end -}}
 
 {{- $pageToc := true -}}
 {{- if isset .Params "toc" }}{{ $pageToc = .Params.toc }}{{ end -}}
 {{- if and site.Params.toc $pageToc (eq .Kind "page") -}}
-  {{- $urls = $urls | append "https://cdn.jsdelivr.net/npm/tocbot@4/dist/tocbot.min.js" -}}
+  {{- $urls = $urls | append $origin.toc.js -}}
 {{- end -}}
 
 {{- if .Params.mermaid -}}
-  {{- $urls = $urls | append "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js" -}}
+  {{- $urls = $urls | append $origin.mermaid.js -}}
 {{- end -}}
 
+{{- /* jsDelivr URLs are merged into a single request, exactly like upstream. */ -}}
 {{- $combined := slice -}}
 {{- range $urls -}}
   {{- if hasPrefix . "https://cdn.jsdelivr.net/" -}}
     {{- $combined = $combined | append (strings.TrimPrefix "https://cdn.jsdelivr.net/" .) -}}
-  {{- else -}}
-    <script defer src="{{ . }}"></script>
   {{- end -}}
 {{- end -}}
 {{- with $combined }}
 <script defer src="https://cdn.jsdelivr.net/combine/{{ delimit . "," }}"></script>
+{{- end }}
+
+{{- /* Self-hosted / absolute URLs are emitted one by one. */ -}}
+{{- range $urls -}}
+  {{- if not (hasPrefix . "https://cdn.jsdelivr.net/") -}}
+    {{- if strings.Contains . "://" }}
+<script defer src="{{ . }}"></script>
+    {{- else }}
+<script defer src="{{ . | relURL }}"></script>
+    {{- end -}}
+  {{- end -}}
 {{- end }}
 
 {{- $js := "commons" -}}
@@ -57,11 +68,11 @@
   <script>
     MathJax = { tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] } };
   </script>
-  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+  <script id="MathJax-script" async src="{{ $origin.mathjax.js }}"></script>
 {{- end }}
 
 {{- if $isPost }}
   {{- if eq (site.Params.pageviews.provider | default "") "goatcounter" }}
-    {{- partial "pageviews/goatcounter.html" . }}
+    {{- partial "pageviews/goatcounter.html" (dict "id" site.Params.analytics.goatcounter.id) }}
   {{- end }}
 {{- end }}

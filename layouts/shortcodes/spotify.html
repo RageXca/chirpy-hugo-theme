@@ -1,0 +1,17 @@
+{{- /* Spotify track/album embed. Usage: {{< spotify id="..." compact=true dark=true >}} */ -}}
+{{- $id := .Get "id" | default (.Get 0) -}}
+{{- $size := 352 -}}
+{{- $theme := "" -}}
+{{- if .Get "compact" }}{{ $size = 152 }}{{ end -}}
+{{- if .Get "dark" }}{{ $theme = "?theme=0" }}{{ end -}}
+<iframe
+  class="embed-audio spotify"
+  src="https://open.spotify.com/embed/track/{{ $id }}{{ $theme }}"
+  height="{{ $size }}"
+  frameborder="0"
+  allowfullscreen=""
+  allowtransparency="true"
+  allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+  loading="lazy"
+>
+</iframe>

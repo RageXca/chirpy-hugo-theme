@@ -16,8 +16,11 @@ The upstream Sass is compiled unchanged, the upstream JavaScript modules are reu
 - Tags, hierarchical categories (2 levels), archives timeline, term pages
 - Dark / light / system mode with persistence
 - Comments (Disqus, Utterances, Giscus), analytics (Google, GoatCounter, Umami, Matomo, Cloudflare, Fathom), GoatCounter pageviews
-- MathJax, Mermaid, GLightbox image popup, lazy loading
-- i18n: `en`, `fr`
+- PWA: generated `/sw.js`, offline cache with deny list, update toast, `/site.webmanifest`
+- Media shortcodes: `video`, `audio`, `youtube`, `bilibili`, `spotify`, `twitch`, `img` (alignment, width classes, LQIP, captions)
+- Author profiles resolved from `data/authors.yml`
+- Self-hosted third-party assets switch (`params.assets.self_host`) using `static/lib/`
+- i18n: all 34 upstream locales (plus bare-subtag aliases), English fallback
 - **No Hugo extended build required** — CSS and JS are pre-built and shipped
 
 ## Quick start
@@ -52,7 +55,11 @@ theme = "chirpy"
   posts = "/posts/:slug/"
 
 [outputs]
-  home = ["HTML", "JSON"]
+  home = ["HTML", "JSON", "SW", "Manifest", "RSS"]
+
+# `/feed.xml` instead of `/index.xml`
+[outputFormats.RSS]
+  baseName = "feed"
 
 [markup]
   [markup.goldmark.renderer]
@@ -93,6 +100,12 @@ Jekyll-only syntax needs small rewrites:
 | `` `/path`{: .filepath} `` | `{{</* filepath */>}}/path{{</* /filepath */>}}` |
 | ```` ```sass … ```{: file='x' } ```` | ```` ```scss {file="x"} ```` |
 | `{% include embed/youtube.html id='…' %}` | `{{</* youtube … */>}}` |
+| `{% include embed/video.html src='…' %}` | `{{</* video src="…" title="…" types="webm|ogv" */>}}` |
+| `{% include embed/audio.html src='…' %}` | `{{</* audio src="…" title="…" */>}}` |
+| `{% include embed/bilibili.html id='…' %}` | `{{</* bilibili BV… */>}}` |
+| `{% include embed/spotify.html id='…' %}` | `{{</* spotify id="…" compact=true dark=true */>}}` |
+| `{% include embed/twitch.html id='…' %}` | `{{</* twitch 123456789 */>}}` |
+| `![alt](x){: .w-50 .left }` | `{{</* img src="x" class="w-50 left" */>}}` |
 
 ## Development
 
@@ -109,8 +122,11 @@ assets/scss/         upstream Sass sources (+ chirpy.scss entry point and Hugo s
 assets/css/          compiled output: chirpy.css, bootstrap.css
 assets/js/src/       upstream ES modules
 assets/js/dist/      per-layout bundles (theme, commons, home, post, page, categories, misc)
+data/                authors.yml, media.yml, origin/{cors,basic}.yml
+i18n/                34 locales (en/fr hand-written, the rest imported from upstream)
 layouts/             Go templates, partials, shortcodes, render hooks
-i18n/                en, fr
+static/lib/          self-hosted copies of the third-party libraries
+static/img/favicons/ favicons + PWA icons
 exampleSite/         demo content and fully commented config
 ```
 

@@ -46,24 +46,24 @@
   <link rel="stylesheet" href="{{ $theme.RelPermalink }}" integrity="{{ $theme.Data.Integrity }}" crossorigin="anonymous">
 
   <!-- Web Font -->
-  {{- $webfonts := site.Params.webfonts | default "https://fonts.googleapis.com/css2?family=Lato:wght@300;400&family=Source+Sans+Pro:wght@400;600;700;900&display=swap" }}
-  <link rel="stylesheet" href="{{ $webfonts }}">
+  {{- $origin := partial "func/origin.html" . }}
+  <link rel="stylesheet" href="{{ $origin.webfonts }}">
 
   <!-- Font Awesome Icons -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7/css/all.min.css">
+  <link rel="stylesheet" href="{{ $origin.fontawesome.css }}">
 
   <!-- 3rd-party Dependencies -->
   {{- $tocEnabled := and site.Params.toc (or (not (isset .Params "toc")) .Params.toc) }}
   {{- if and $tocEnabled (eq .Kind "page") }}
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tocbot@4/dist/tocbot.min.css">
+    <link rel="stylesheet" href="{{ $origin.toc.css }}">
   {{- end }}
 
   {{- if in (slice "home" "page" "term" "section" "taxonomy") .Kind }}
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/loading-attribute-polyfill@2/dist/loading-attribute-polyfill.min.css">
+    <link rel="stylesheet" href="{{ (index $origin "lazy-polyfill").css }}">
   {{- end }}
 
   {{- if or (eq .Kind "page") .IsHome }}
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox@3/dist/css/glightbox.min.css">
+    <link rel="stylesheet" href="{{ $origin.glightbox.css }}">
   {{- end }}
 
   <!-- Scripts -->
@@ -77,6 +77,19 @@
   {{ partial "js-selector.html" . }}
 
   {{- if hugo.IsProduction }}
+    {{- /* PWA: register the generated /sw.js and enable the update prompt. */ -}}
+    {{- with site.Params.pwa }}{{ if .enabled }}
+      {{- $app := resources.Get "js/dist/app.min.js" }}
+      {{- $register := false }}
+      {{- with .cache }}{{ $register = .enabled | default false }}{{ end }}
+      <script
+        defer
+        src="{{ with $app }}{{ (. | fingerprint).RelPermalink }}{{ else }}{{ "js/dist/app.min.js" | relURL }}{{ end }}"
+        data-register="{{ $register }}"
+        data-sw="{{ "sw.js" | relLangURL }}"
+      ></script>
+    {{- end }}{{ end }}
+
     {{ partial "analytics.html" . }}
   {{- end }}
 

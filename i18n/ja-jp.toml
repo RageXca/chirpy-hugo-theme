@@ -1,0 +1,130 @@
+# Generated from upstream _data/locales/ja-JP.yml
+
+[layout_post]
+other = "投稿"
+
+[layout_category]
+other = "カテゴリー"
+
+[layout_tag]
+other = "タグ"
+
+[home]
+other = "ホーム"
+
+[categories]
+other = "カテゴリー"
+
+[tags]
+other = "タグ"
+
+[archives]
+other = "アーカイブ"
+
+[about]
+other = "このサイトについて"
+
+[search_hint]
+other = "検索"
+
+[cancel]
+other = "キャンセル"
+
+[no_results]
+other = "該当なし"
+
+[lastmod]
+other = "最近更新された投稿"
+
+[trending_tags]
+other = "トレンドのタグ"
+
+[toc]
+other = "コンテンツ"
+
+[license_template]
+other = "この投稿は投稿者によって {{ .license }} の下でライセンスされています。"
+
+[license_name]
+other = "CC BY 4.0"
+
+[license_link]
+other = "https://creativecommons.org/licenses/by/4.0/"
+
+[copyright_brief]
+other = "Some rights reserved."
+
+[copyright_verbose]
+other = "Except where otherwise noted, the blog posts on this site are licensed under the Creative Commons Attribution 4.0 International (CC BY 4.0) License by the author."
+
+[meta_template]
+other = "{{ .platform }} 用の {{ .theme }} を使用しています。"
+
+[not_found_statement]
+other = "このURLは存在しないものを指し示しています。"
+
+[update_found]
+other = "新しいコンテンツがあります"
+
+[update]
+other = "更新"
+
+[theme_light]
+other = "ライト"
+
+[theme_dark]
+other = "ダーク"
+
+[theme_system]
+other = "システム"
+
+[written_by]
+other = "投稿者"
+
+[posted]
+other = "投稿日"
+
+[updated]
+other = "更新日"
+
+[words]
+other = "語"
+
+[pageview_measure]
+other = "回閲覧"
+
+[read_time_unit]
+other = "分"
+
+[read_time_prompt]
+other = "で読めます"
+
+[edit_post]
+other = "この投稿を編集"
+
+[further_reading]
+other = "さらに読む"
+
+[share]
+other = "シェア"
+
+[newer]
+other = "次"
+
+[older]
+other = "前"
+
+[copied]
+other = "コピーしました"
+
+[share_link_title]
+other = "リンクをコピー"
+
+[share_link_succeed]
+other = "リンクをコピーしました"
+
+[date_format_dayjs]
+other = "YYYY/MM/DD"
+
+[date_format]
+other = "2006/01/02"

@@ -1,0 +1,148 @@
+# Generated from upstream _data/locales/it-IT.yml
+
+[layout_post]
+other = "Post"
+
+[layout_category]
+other = "Categoria"
+
+[layout_tag]
+other = "Tag"
+
+[home]
+other = "Pagina principale"
+
+[categories]
+other = "Categorie"
+
+[tags]
+other = "Tags"
+
+[archives]
+other = "Archivio"
+
+[about]
+other = "Informazioni"
+
+[search_hint]
+other = "ricerca"
+
+[cancel]
+other = "Cancella"
+
+[no_results]
+other = "Oops! La ricerca non ha fornito risultati."
+
+[lastmod]
+other = "Aggiornati recentemente"
+
+[trending_tags]
+other = "Tags più cliccati"
+
+[toc]
+other = "Contenuti"
+
+[license_template]
+other = "Questo post è sotto licenza {{ .license }} a nome dell'autore."
+
+[license_name]
+other = "CC BY 4.0"
+
+[license_link]
+other = "https://creativecommons.org/licenses/by/4.0/"
+
+[copyright_brief]
+other = "Alcuni diritti riservati."
+
+[copyright_verbose]
+other = "Eccetto quando esplicitamente menzionato, i post di questo blog sono da ritenersi sotto i termini di licenza Creative Commons Attribution 4.0 International (CC BY 4.0)."
+
+[meta_template]
+other = "Servizio offerto da {{ .platform }} con tema {{ .theme }}"
+
+[not_found_statement]
+other = "Ci scusiamo, non è stato possibile trovare l'URL in questione. Potrebbe puntare ad una pagina non esistente."
+
+[update_found]
+other = "Nuovi contenuti trovati"
+
+[update]
+other = "Aggiornamento"
+
+[theme_light]
+other = "Chiaro"
+
+[theme_dark]
+other = "Scuro"
+
+[theme_system]
+other = "Sistema"
+
+[written_by]
+other = "Da"
+
+[posted]
+other = "Postato"
+
+[updated]
+other = "Aggiornato"
+
+[words]
+other = "parole"
+
+[pageview_measure]
+other = "visioni"
+
+[read_time_unit]
+other = "min"
+
+[read_time_prompt]
+other = "lettura"
+
+[edit_post]
+other = "Modifica questo post"
+
+[further_reading]
+other = "Continua a leggere"
+
+[share]
+other = "Condividi"
+
+[newer]
+other = "Più recenti"
+
+[older]
+other = "Meno recenti"
+
+[copied]
+other = "Copiato!"
+
+[share_link_title]
+other = "Copia link"
+
+[share_link_succeed]
+other = "Link copiato con successo!"
+
+[category_singular]
+other = "categoria"
+
+[category_plural]
+other = "categorie"
+
+[post_singular]
+other = "post"
+
+[post_plural]
+other = "posts"
+
+[date_format_dayjs]
+other = "ll"
+
+[date_format_dayjs_archives]
+other = "MMM"
+
+[date_format]
+other = "Jan 2, 2006"
+
+[date_format_archives]
+other = "Jan"

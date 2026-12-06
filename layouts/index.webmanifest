@@ -1,0 +1,23 @@
+{
+  "name": {{ site.Title | jsonify }},
+  "short_name": {{ site.Title | jsonify }},
+  "description": {{ (site.Params.description | default site.Title) | jsonify }},
+  "icons": [
+    {
+      "src": {{ "img/favicons/web-app-manifest-192x192.png" | relURL | jsonify }},
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": {{ "img/favicons/web-app-manifest-512x512.png" | relURL | jsonify }},
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "start_url": {{ "/" | relURL | jsonify }},
+  "scope": {{ "/" | relURL | jsonify }},
+  "theme_color": "#2a1e6b",
+  "background_color": "#ffffff",
+  "display": "standalone"
+}

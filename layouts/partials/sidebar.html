@@ -96,7 +96,7 @@
           {{- $url = printf "javascript:void(location.href = 'mailto:' + ['%s','%s'].join('@'))" (index $email 0) (index $email 1) }}
         {{- end }}{{ end }}
       {{- else if eq $type "rss" }}
-        {{- $url = "index.xml" | relLangURL }}
+        {{- $url = "feed.xml" | relLangURL }}
       {{- else }}
         {{- $url = .url | default "" }}
       {{- end }}

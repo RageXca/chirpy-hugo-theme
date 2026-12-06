@@ -1,0 +1,148 @@
+# Generated from upstream _data/locales/fa-IR.yml
+
+[layout_post]
+other = "پست"
+
+[layout_category]
+other = "دسته‌بندی"
+
+[layout_tag]
+other = "برچسب"
+
+[home]
+other = "خانه"
+
+[categories]
+other = "دسته‌بندی‌ها"
+
+[tags]
+other = "برچسب‌ها"
+
+[archives]
+other = "آرشیو"
+
+[about]
+other = "درباره"
+
+[search_hint]
+other = "جستجو"
+
+[cancel]
+other = "لغو"
+
+[no_results]
+other = "متأسفیم! هیچ نتیجه‌ای یافت نشد."
+
+[lastmod]
+other = "آخرین به‌روزرسانی"
+
+[trending_tags]
+other = "برچسب‌های پرطرفدار"
+
+[toc]
+other = "فهرست مطالب"
+
+[license_template]
+other = "این پست تحت مجوز {{ .license }} توسط نویسنده منتشر شده است."
+
+[license_name]
+other = "CC BY 4.0"
+
+[license_link]
+other = "https://creativecommons.org/licenses/by/4.0/"
+
+[copyright_brief]
+other = "برخی حقوق محفوظ است."
+
+[copyright_verbose]
+other = "به‌جز مواردی که خلاف آن ذکر شده باشد، محتوای پست‌های این وبلاگ تحت مجوز Creative Commons Attribution 4.0 International (CC BY 4.0) توسط نویسنده منتشر شده‌اند."
+
+[meta_template]
+other = "با استفاده از قالب {{ .theme }} برای {{ .platform }}"
+
+[not_found_statement]
+other = "متأسفیم، لینک زیر معتبر نیست یا به صفحه‌ای که وجود ندارد اشاره می‌کند."
+
+[update_found]
+other = "محتوای جدیدی پیدا شد"
+
+[update]
+other = "به‌روزرسانی"
+
+[theme_light]
+other = "روشن"
+
+[theme_dark]
+other = "تیره"
+
+[theme_system]
+other = "سیستم"
+
+[written_by]
+other = "نوشته شده توسط"
+
+[posted]
+other = "منتشر شده"
+
+[updated]
+other = "به‌روزرسانی شده"
+
+[words]
+other = "کلمه"
+
+[pageview_measure]
+other = "بازدید"
+
+[read_time_unit]
+other = "دقیقه "
+
+[read_time_prompt]
+other = " زمان مطالعه"
+
+[edit_post]
+other = "ویرایش این پست"
+
+[further_reading]
+other = "بیشتر بخوانید"
+
+[share]
+other = "اشتراک‌گذاری"
+
+[newer]
+other = "جدیدتر"
+
+[older]
+other = "قدیمی‌تر"
+
+[copied]
+other = "کپی شد!"
+
+[share_link_title]
+other = "کپی لینک"
+
+[share_link_succeed]
+other = "لینک با موفقیت کپی شد!"
+
+[category_singular]
+other = "دسته‌بندی"
+
+[category_plural]
+other = "دسته‌بندی‌"
+
+[post_singular]
+other = "پست"
+
+[post_plural]
+other = "پست‌"
+
+[date_format_dayjs]
+other = "ll"
+
+[date_format_dayjs_archives]
+other = "MMM"
+
+[date_format]
+other = "Jan 2, 2006"
+
+[date_format_archives]
+other = "Jan"

@@ -11,9 +11,23 @@
       {{- $type := .type }}
       {{- $icon := .icon }}
       {{- $link := .link | replaceRE "TITLE" $title | replaceRE "URL" $url }}
-      <a href="{{ $link }}" target="_blank" rel="noopener" data-bs-toggle="tooltip" data-bs-placement="top" title="{{ $type }}" aria-label="{{ $type }}">
-        <i class="fa-fw {{ $icon }}"></i>
-      </a>
+      {{- if eq $type "Mastodon" }}
+        <script defer type="module" src="https://cdn.jsdelivr.net/npm/@justinribeiro/share-to-mastodon/+esm"></script>
+        <button class="btn text-start" data-bs-toggle="tooltip" data-bs-placement="top" title="{{ $type }}" aria-label="{{ $type }}">
+          <share-to-mastodon
+            class="share-mastodon"
+            message="{{ $title }}"
+            url="{{ $url }}"
+            {{- with .instances }} customInstanceList="{{ . | jsonify | htmlEscape }}"{{ end }}
+          >
+            <i class="fa-fw {{ $icon }}"></i>
+          </share-to-mastodon>
+        </button>
+      {{- else }}
+        <a href="{{ $link }}" target="_blank" rel="noopener" data-bs-toggle="tooltip" data-bs-placement="top" title="{{ $type }}" aria-label="{{ $type }}">
+          <i class="fa-fw {{ $icon }}"></i>
+        </a>
+      {{- end }}
     {{- end }}
 
     <button

@@ -1,0 +1,148 @@
+# Generated from upstream _data/locales/th.yml
+
+[layout_post]
+other = "โพสต์"
+
+[layout_category]
+other = "หมวดหมู่"
+
+[layout_tag]
+other = "แท็ก"
+
+[home]
+other = "หน้าแรก"
+
+[categories]
+other = "หมวดหมู่"
+
+[tags]
+other = "แท็ก"
+
+[archives]
+other = "คลังเก็บ"
+
+[about]
+other = "เกี่ยวกับ"
+
+[search_hint]
+other = "ค้นหา"
+
+[cancel]
+other = "ยกเลิก"
+
+[no_results]
+other = "โอ๊ะ! ไม่พบผลลัพธ์"
+
+[lastmod]
+other = "อัปเดตล่าสุด"
+
+[trending_tags]
+other = "แท็กยอดนิยม"
+
+[toc]
+other = "เนื้อหา"
+
+[license_template]
+other = "โพสต์นี้อยู่ภายใต้การอนุญาต {{ .license }} โดยผู้เขียน"
+
+[license_name]
+other = "CC BY 4.0"
+
+[license_link]
+other = "https://creativecommons.org/licenses/by/4.0/"
+
+[copyright_brief]
+other = "สงวนลิขสิทธิ์เป็นบางส่วน"
+
+[copyright_verbose]
+other = "เว้นแต่ว่าจะระบุเป็นอย่างอื่น โพสต์บนเว็บไซต์นี้อยู่ภายใต้ สัญญาอนุญาตครีเอทีฟคอมมอนส์แบบ 4.0 นานาชาติ (CC BY 4.0) โดยผู้เขียน"
+
+[meta_template]
+other = "กำลังใช้ธีมของ {{ .platform }} ชื่อ {{ .theme }}"
+
+[not_found_statement]
+other = "ขออภัย เราวาง URL นั้นไว้ผิดที่ หรือมันชี้ไปยังสิ่งที่ไม่มีอยู่"
+
+[update_found]
+other = "พบเนื้อหาใหม่"
+
+[update]
+other = "อัปเดต"
+
+[theme_light]
+other = "สว่าง"
+
+[theme_dark]
+other = "มืด"
+
+[theme_system]
+other = "ระบบ"
+
+[written_by]
+other = "โดย"
+
+[posted]
+other = "โพสต์เมื่อ"
+
+[updated]
+other = "อัปเดตเมื่อ"
+
+[words]
+other = "คำ"
+
+[pageview_measure]
+other = "ครั้ง"
+
+[read_time_unit]
+other = "นาที"
+
+[read_time_prompt]
+other = "อ่าน"
+
+[edit_post]
+other = "แก้ไขโพสต์นี้"
+
+[further_reading]
+other = "อ่านต่อ"
+
+[share]
+other = "แชร์"
+
+[newer]
+other = "ใหม่กว่า"
+
+[older]
+other = "เก่ากว่า"
+
+[copied]
+other = "คัดลอกแล้ว!"
+
+[share_link_title]
+other = "คัดลอกลิงก์"
+
+[share_link_succeed]
+other = "คัดลอกลิงก์เรียบร้อยแล้ว!"
+
+[category_singular]
+other = "หมวดหมู่"
+
+[category_plural]
+other = "หมวดหมู่"
+
+[post_singular]
+other = "โพสต์"
+
+[post_plural]
+other = "โพสต์"
+
+[date_format_dayjs]
+other = "ll"
+
+[date_format_dayjs_archives]
+other = "MMM"
+
+[date_format]
+other = "Jan 2, 2006"
+
+[date_format_archives]
+other = "Jan"

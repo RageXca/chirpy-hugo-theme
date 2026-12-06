@@ -1,0 +1,130 @@
+# Generated from upstream _data/locales/ca-ES.yml
+
+[layout_post]
+other = "Entrada"
+
+[layout_category]
+other = "Categoria"
+
+[layout_tag]
+other = "Etiqueta"
+
+[home]
+other = "Inici"
+
+[categories]
+other = "Categories"
+
+[tags]
+other = "Etiquetes"
+
+[archives]
+other = "Arxiu"
+
+[about]
+other = "Sobre"
+
+[search_hint]
+other = "Cercar"
+
+[cancel]
+other = "Cancel·lar"
+
+[no_results]
+other = "Ups! No s'han trobat resultats."
+
+[lastmod]
+other = "Actualitzat recentment"
+
+[trending_tags]
+other = "Etiquetes populars"
+
+[toc]
+other = "Taula de continguts"
+
+[license_template]
+other = "Aquesta entrada està llicenciada sota {{ .license }} per l'autor."
+
+[license_name]
+other = "CC BY 4.0"
+
+[license_link]
+other = "https://creativecommons.org/licenses/by/4.0/"
+
+[copyright_brief]
+other = "Alguns drets reservats."
+
+[copyright_verbose]
+other = "Excepte que s'indiqui explícitament, les entrades d'aquest blog estan llicenciades sota la llicència Creative Commons Attribution 4.0 International (CC BY 4.0) per l'autor."
+
+[meta_template]
+other = "Fet amb {{ .platform }} utilitzant el tema {{ .theme }}"
+
+[not_found_statement]
+other = "Ho sentim, hem perdut aquesta URL o apunta a alguna cosa que no existeix."
+
+[update_found]
+other = "Hi ha contingut nou disponible"
+
+[update]
+other = "Actualitzar"
+
+[theme_light]
+other = "Clar"
+
+[theme_dark]
+other = "Fosc"
+
+[theme_system]
+other = "Sistema"
+
+[written_by]
+other = "Per"
+
+[posted]
+other = "Publicat"
+
+[updated]
+other = "Actualitzat"
+
+[words]
+other = "paraules"
+
+[pageview_measure]
+other = "visites"
+
+[read_time_unit]
+other = "min"
+
+[read_time_prompt]
+other = " de lectura"
+
+[edit_post]
+other = "Edita aquesta entrada"
+
+[further_reading]
+other = "Entrades relacionades"
+
+[share]
+other = "Compartir"
+
+[newer]
+other = "Següent"
+
+[older]
+other = "Anterior"
+
+[copied]
+other = "Copiat!"
+
+[share_link_title]
+other = "Copiar enllaç"
+
+[share_link_succeed]
+other = "Enllaç copiat!"
+
+[date_format_dayjs]
+other = "YYYY/MM/DD"
+
+[date_format]
+other = "2006/01/02"

@@ -1,0 +1,34 @@
+{{- /* Resolve author ids against data/authors.yml (upstream `_data/authors.yml`),
+       falling back to a plain name string. Params: ctx. */ -}}
+{{- $ctx := . -}}
+{{- $authors := $ctx.Params.authors | default $ctx.Params.author -}}
+{{- $list := slice -}}
+{{- with $authors -}}
+  {{- if reflect.IsSlice . }}{{ $list = . }}{{ else }}{{ $list = slice . }}{{ end -}}
+{{- end -}}
+{{- $out := "" -}}
+{{- if $list -}}
+  {{- range $i, $a := $list -}}
+    {{- if $i }}{{ $out = printf "%s, " $out }}{{ end -}}
+    {{- $info := index hugo.Data.authors $a -}}
+    {{- if $info -}}
+      {{- $name := $info.name | default $a -}}
+      {{- with $info.url -}}
+        {{- $out = printf "%s<a href=\"%s\">%s</a>" $out . $name -}}
+      {{- else -}}
+        {{- $out = printf "%s%s" $out $name -}}
+      {{- end -}}
+    {{- else -}}
+      {{- $out = printf "%s%s" $out $a -}}
+    {{- end -}}
+  {{- end -}}
+{{- else -}}
+  {{- with site.Params.social -}}
+    {{- if .links -}}
+      {{- $out = printf "<a href=\"%s\">%s</a>" (index .links 0) .name -}}
+    {{- else -}}
+      {{- $out = .name -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return ($out | safeHTML) -}}
