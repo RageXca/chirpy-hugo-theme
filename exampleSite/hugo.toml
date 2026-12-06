@@ -163,6 +163,16 @@ hasCJKLanguage = false
     icon = "fab fa-telegram"
     link = "https://t.me/share/url?url=URL&text=TITLE"
 
+  # Raw HTML injected before </head> (upstream `_includes/metadata-hook.html`)
+  custom_head = ""
+
+  # Serve the third-party libraries from `static/lib/` instead of jsDelivr.
+  # MathJax and Mermaid always stay on the CDN (20 MB / 3.2 MB).
+  [params.assets]
+    [params.assets.self_host]
+      enabled = false
+      # env = "production"   # restrict self-hosting to one Hugo environment
+
   [params.pwa]
     enabled = false
     [params.pwa.cache]
